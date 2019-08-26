@@ -5,9 +5,9 @@ Bash tends to output text - Powershell outputs objects. This can be super helpfu
 ### Pinging
     ping 
 #### options:
---h : help 
--n : count of packets to send
--i : Time To Live
+* --h : help 
+* -n : count of packets to send
+* -i : Time To Live
 ### Help
     man (command name)
     help (command name)
