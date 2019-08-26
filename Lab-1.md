@@ -1,9 +1,38 @@
 #### Summary
-Used Vsphere to configure a Win10 and [[Opensense]] VMs. The firewall bridged two networks, 10.0.5.0/24(LAN) and 10.0.17.0/24(WAN). The Win10 machine was behind the firewall.
+Used Vsphere to configure a Win10 and [[Opensense]] VMs. The firewall bridged two networks, 10.0.5.0/24(WAN) and 10.0.17.0/24(LAN). The Win10 machine was behind the firewall. All this was protected from the outer internet by another firewall. 
+##### Reassigning Interfaces 
+This process changes which NICs are connected to the firewall as the LAN/WAN. 
+To skip a step, hit enter on an empty field.
+* Hit 1 (Assign interfaces)
+* Do not configure VLANs now
+* WAN should be named em0
+* LAN should be named em1
+* Hit enter to skip the optional interface
+##### Setting IPs for an interface
+This has to be done for each interface (LAN/WAN)
+* Hit 2 (Set interface IP Address)
+* Do not use DHCP (we are setting IPs manually) 
+###### LAN
+* Enter IP address (10.0.5.2)
+* Select 24 bits for the subnet (slash notation /8 /16 /24)
+* No upstream gateway
+* No DHCP
+* No IPv6
+* No LAN DHCP server
+* No HTTP
+###### WAN
+* Enter IP address (10.0.17.x)
+* Select 24 bits for the subnet (slash notation /8 /16 /24)
+* Upstream gateway is 10.0.17.2
+* IPv4 Nameserver is 10.0.17.2
+* No DHCP
+* No IPv6
+* No LAN DHCP server
+* No HTTP
 #### Terms from Lab 
 * WAN - Wide Area Network
 
-   Generally untrusted, on opposite side of the firewall
+Generally untrusted, on opposite side of the firewall
 * LAN - Local Area Network
 
-   Generally trusted machines only - side that you manage. "Behind" the firewall. 
+Generally trusted machines only - side that you manage. "Behind" the firewall. 
