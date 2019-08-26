@@ -39,6 +39,13 @@ This has to be done for each interface (LAN/WAN)
 * Select Use the following IP address
 * Set an IPv4 address and subnet mask
 ###### IMPORTANT NOTE: The default gateway and preferred DNS server is the IP address of the LAN interface of your firewall.
+#### Configuring Firewall from GUI 
+Note: these steps must be done from the workstation inside the LAN
+* Click on System Wizard
+* Set Hostname to fw1-david
+* Set Domain to david.local
+* RFC1918 Networks: uncheck "Block private networks from entering via WAN"
+* System root password - if changed, remember to write it down somewhere
 
 #### Terms from Lab 
 * WAN - Wide Area Network
