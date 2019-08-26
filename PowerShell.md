@@ -11,3 +11,4 @@ Bash tends to output text - Powershell outputs objects. This can be super helpfu
 ### Help
     man (command name)
     help (command name)
+You can also use the --h flag or -h flag 
