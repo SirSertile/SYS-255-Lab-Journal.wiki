@@ -1,0 +1,6 @@
+# Overview
+[Opensense](https://opnsense.org/about/about-opnsense/) is based off of pfSense and m0n0. It is also open-source and was released in January 2015. 
+## What does Opensense do?
+Opensense is a firewall, so it is used to filter and route packets.
+
+Opensense is based off of a BSD system.
