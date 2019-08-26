@@ -54,3 +54,6 @@ Generally untrusted, on opposite side of the firewall
 * LAN - Local Area Network
 
 Generally trusted machines only - side that you manage. "Behind" the firewall. 
+* Upstream Gateway 
+
+If we view OpenSense firewalls like a filter, the upstream gateway is the input of un-filtered information. 
