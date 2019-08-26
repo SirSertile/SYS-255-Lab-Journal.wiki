@@ -1,5 +1,6 @@
 #### Summary
 Used Vsphere to configure a Win10 and [[Opensense]] VMs. The firewall bridged two networks, 10.0.5.0/24(WAN) and 10.0.17.0/24(LAN). The Win10 machine was behind the firewall. All this was protected from the outer internet by another firewall. 
+#### Configuring OpenSense
 ##### Reassigning Interfaces 
 This process changes which NICs are connected to the firewall as the LAN/WAN. 
 To skip a step, hit enter on an empty field.
@@ -29,6 +30,16 @@ This has to be done for each interface (LAN/WAN)
 * No IPv6
 * No LAN DHCP server
 * No HTTP
+#### Configuring Workstation
+##### Setting IP 
+* Network and sharing center 
+* Right click on connection name
+* Click on Properties 
+* Click on Internet Protocol Version 4 (TCP/IPv4) 
+* Select Use the following IP address
+* Set an IPv4 address and subnet mask
+###### IMPORTANT NOTE: The default gateway and preferred DNS server is the IP address of the LAN interface of your firewall.
+
 #### Terms from Lab 
 * WAN - Wide Area Network
 
