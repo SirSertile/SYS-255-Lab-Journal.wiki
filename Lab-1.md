@@ -3,7 +3,7 @@ Used Vsphere to configure a Win10 and [[Opensense]] VMs. The firewall bridged tw
 #### Terms from Lab 
 * WAN - Wide Area Network
 
-  Generally untrusted, on opposite side of the firewall
+   Generally untrusted, on opposite side of the firewall
 * LAN - Local Area Network
 
-  Generally trusted machines only - side that you manage. "Behind" the firewall. 
+   Generally trusted machines only - side that you manage. "Behind" the firewall. 
