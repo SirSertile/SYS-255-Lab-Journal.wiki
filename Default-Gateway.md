@@ -1,1 +1,1 @@
-The Default Gateway is defined on each device. It is the address that it directs packets to that are not in the network, as defined by the network mask. 
+The Default Gateway is defined on each device. It is the address that the computer sends packets to when the IP is not in the network. The computer uses the network mask to determine which IPs are in the network. Typically, the Default Gateway is a port on the router or firewall.
