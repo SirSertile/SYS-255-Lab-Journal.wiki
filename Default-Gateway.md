@@ -1,0 +1,1 @@
+The Default Gateway is defined on each device. It is the address that it directs packets to that are not in the network, as defined by the network mask. 
