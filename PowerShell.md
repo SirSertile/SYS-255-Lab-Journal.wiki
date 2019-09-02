@@ -12,3 +12,6 @@ Bash tends to output text - Powershell outputs objects. This can be super helpfu
     man (command name)
     help (command name)
 You can also use the --h flag or -h flag 
+### Retrieving hostname
+    whoami
+Prints the hostname 
