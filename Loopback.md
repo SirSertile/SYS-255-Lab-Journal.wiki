@@ -1,0 +1,1 @@
+Loopback or lo is an IP used to refer to the computer. The IP is 127.0.0.1. It is used when a DNS server uses its own DNS services. 
