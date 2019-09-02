@@ -5,9 +5,9 @@
 
 8/26/19: [[Lab 2]] 
 ## Topics
+* [[Common Tasks ( Windows ) ]]
 * [[PowerShell]]
 * [[Opensense]]
 * [[Networking]]
-* [[Common Tasks ( Windows ) ]]
 * [[AD-DS]]
 * [[DNS]]
