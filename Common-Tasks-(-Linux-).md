@@ -1,1 +1,2 @@
 * [[CLI]]
+* [[Adding a user]]
