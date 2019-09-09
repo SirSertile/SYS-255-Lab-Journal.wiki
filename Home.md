@@ -5,6 +5,8 @@
 
 8/26/19: [[Lab 2]] 
 * Configured a Windows Server 2019 machine to provide DNS services and Active Directory Domain Services. Configured a workstation to use the DNS services and accept logins from the AD-DS.
+
+9/9/19: [[Lab 3]] 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
 * [[PowerShell]]
