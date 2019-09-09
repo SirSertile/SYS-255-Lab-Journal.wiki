@@ -10,5 +10,17 @@
      GATEWAY=10.0.5.2
      DNS1=10.0.5.5
      DOMAIN=david.local```
-* Restart the network 
-     ```systemctl restart network```
+* Restart the network with the command ```systemctl restart network```
+* Set the hostname to dhcp01-david with ```hostnamectl set-hostname yourhostnamehere```
+##### Alternate method
+* Use the command ```nmtui```
+* Select Edit a connection
+* Select the correct interface and select edit
+* Apply needed changes
+* Set the hostname to dhcp01-david
+* Restart the network with the command ```systemctl restart network```
+##### Adding a privileged user
+* ```useradd``` username 
+* ```passwd``` username
+* ```usermod -aG ``` target_group username
+###### Note: for a privileged user, target_group is ```wheel```. 
