@@ -9,6 +9,7 @@
 9/9/19: [[Lab 3]] 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
+* [[Common Tasks ( Linux ) ]]
 * [[PowerShell]]
 * [[Opensense]]
 * [[Networking]]
