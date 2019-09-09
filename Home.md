@@ -7,6 +7,7 @@
 * Configured a Windows Server 2019 machine to provide DNS services and Active Directory Domain Services. Configured a workstation to use the DNS services and accept logins from the AD-DS.
 
 9/9/19: [[Lab 3]] 
+* Configured a CentOS system and added networking and a privileged user. Also used ssh from a windows machine to log in remotely. 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
 * [[Common Tasks ( Linux ) ]]
