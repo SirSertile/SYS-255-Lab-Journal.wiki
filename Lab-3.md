@@ -24,3 +24,6 @@
 * ```passwd``` username
 * ```usermod -aG ``` target_group username
 ###### Note: for a privileged user, target_group is ```wheel```. 
+##### Remote Access
+* ```ssh address``` allows you to access the machine at a certain address
+##### Note: this works on AD01, not WKS01
