@@ -1,3 +1,3 @@
 * [[CLI]]
 * [[Adding a user]]
-* [[Setting Static IP]]
+* [[Setting Static IP on Linux]]
