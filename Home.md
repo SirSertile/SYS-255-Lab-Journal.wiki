@@ -8,6 +8,9 @@
 
 9/9/19: [[Lab 3]] 
 * Configured a CentOS system and added networking and a privileged user. Also used ssh from a windows machine to log in remotely. 
+
+9/16/19 [[Lab 4]]
+
 ## Topics
 * [[Common Tasks ( Windows ) ]]
 * [[Common Tasks ( Linux ) ]]
