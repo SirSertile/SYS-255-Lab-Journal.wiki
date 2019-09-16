@@ -8,7 +8,7 @@
 * Execute - 1
 
 Add them together for the permissions for a certain category. 
-###### i.e rwx = 7, rx = 5, rw = 6, no permissions = 0
+###### i.e rwx = 7, rx = 5, rw = 6, wx = 3 no permissions = 0
 
 To get a full 3 digit representation of the rwx permissions, concatenate 3 of these categories together. The order is user, group, then other.
 ##### Associated commands
