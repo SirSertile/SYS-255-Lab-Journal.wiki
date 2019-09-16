@@ -1,5 +1,5 @@
 ##### User, Group, Other
-* User - Who owns the file
+* User - Who owns the file, usually who created the file.
 * Group - The group the file is associated with 
 * Other - Users who don't fall into the User or Group category
 ##### Octal
