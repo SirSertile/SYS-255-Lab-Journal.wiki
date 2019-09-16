@@ -17,7 +17,8 @@
 * The config file is for dhcp is located at `/etc/dhcp/dhcpd.conf`
 * nano into it as root
 * Here is a sample config
-`subnet 10.0.5.0 netmask 255.255.255.0 { 
+
+```subnet 10.0.5.0 netmask 255.255.255.0 { 
     option routers 10.0.5.2;
     option subnet-mask 255.255.255.0;
     option domain-name "david.local";
@@ -25,5 +26,5 @@
     range 10.0.5.100 10.0.5.150;
     default-lease-time 3600;
     max-lease-time 14400;
-}`
+}```
 
