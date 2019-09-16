@@ -29,4 +29,15 @@ subnet 10.0.5.0 netmask 255.255.255.0 {
     max-lease-time 14400;
 }
 ```
+###### Note: default and max lease time are in seconds. 3600s = 1 hour
+##### Turning on DHCP services
+* Run these commands as root
+* `systemctl start dhcpd`
+* `systemctl enable dhcpd`
+* `systemctl status dhcpd`
+##### Allowing DHCP through the firewall 
+* `firewall-cmd --add-service=dhcp --permanent`
+* `firewall-cmd --reload`
+* `firewall-cmd --list-all`
+
 
