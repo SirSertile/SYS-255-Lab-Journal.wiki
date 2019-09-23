@@ -8,7 +8,8 @@
 * Select New 
 * Select Organizational Unit
 ##### Create a structure 
-- SYS255
-  - Accounts
-  - Computers
-  - Groups
+* With Nesting 
+* SYS255
+  * Accounts
+  * Computers
+  * Groups
