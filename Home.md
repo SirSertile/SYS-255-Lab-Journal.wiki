@@ -10,6 +10,7 @@
 * Configured a CentOS system and added networking and a privileged user. Also used ssh from a windows machine to log in remotely. 
 
 9/16/19 [[Lab 4]]
+* Configured the AD01 machine to be able to SSH into the DHCP01 machine and then configured DHCP services via CLI
 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
