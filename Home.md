@@ -12,6 +12,8 @@
 9/16/19 [[Lab 4]]
 * Configured the AD01 machine to be able to SSH into the DHCP01 machine and then configured DHCP services via CLI
 
+9/23/19 [[Lab 5]]
+
 ## Topics
 * [[Common Tasks ( Windows ) ]]
 * [[Common Tasks ( Linux ) ]]
