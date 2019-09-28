@@ -4,7 +4,7 @@
 * Used Vsphere to configure a Win10 and Opensense VMs. The firewall bridged two networks, 10.0.5.0/24(WAN) and 10.0.17.0/24(LAN). The Win10 machine was behind the firewall. All this was protected from the outer internet by another firewall.
 
 8/26/19: [[Lab 2]] 
-* Configured a Windows Server 2019 machine to provide DNS services and Active Directory Domain Services. Configured a workstation to use the DNS services and accept logins from the AD-DS.
+* Configured AD01 to provide DNS services and Active Directory Domain Services. Configured a workstation to use the DNS services and accept logins from the AD-DS.
 
 9/9/19: [[Lab 3]] 
 * Configured a CentOS system and added networking and a privileged user. Also used ssh from a windows machine to log in remotely. 
@@ -13,6 +13,7 @@
 * Configured the AD01 machine to be able to SSH into the DHCP01 machine and then configured DHCP services via CLI
 
 9/23/19 [[Lab 5]]
+* Set up Group Policy and Created Organizational Units on the AD01 machine.
 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
