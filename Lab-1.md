@@ -46,6 +46,7 @@ This has to be done for each interface (LAN/WAN)
 ###### IMPORTANT NOTE: The network interface on VMware of the workstation must be connected to the LAN network
 #### Configuring Firewall from GUI 
 Note: these steps must be done from the workstation inside the LAN
+* Visit 10.0.5.2 in a web browser.
 * Click on System Wizard
 * Set Hostname to fw1-david
 * Set Domain to david.local
