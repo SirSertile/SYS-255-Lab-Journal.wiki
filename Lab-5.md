@@ -21,7 +21,7 @@
 * Check User must change password at next logon
 ##### Move WKS01
 * Find your WKS01 computer under the main Computers group into your created Computers OU
-##### Create a Group 
+##### Create a Group to control desktop wallpaper
 * Create a group under SYS255/Groups
 * Name it custom-desktop
 * Select Global for Group Scope
@@ -67,7 +67,7 @@
 * Enter the wallpaper's path 
 ###### Note: remember to use nslookup to get the hostname and the AD01 server. Do not include the domain extension ( david.local ) 
 ###### Should look like \\servername\rest_of\the_path
-##### Disable Last Login
+##### Disable showing Last Login
 * Create another GPO under SYS255/Computers called DisableLastLogin
 * Apply the filter to Domain Computers, not Authenticated Users
 * Remove it from Authenticated Users
