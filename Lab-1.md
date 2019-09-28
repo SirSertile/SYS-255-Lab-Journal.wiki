@@ -47,6 +47,7 @@ Note: these steps must be done from the workstation inside the LAN
 * RFC1918 Networks: uncheck "Block private networks from entering via WAN"
 * System root password - if changed, remember to write it down somewhere
 
+# Make sure WKS01, AD01, DHCP01, and all other non-FW01 machines are connected to the LAN, not the WAN
 #### Terms from Lab 
 * WAN - Wide Area Network
 
