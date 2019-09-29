@@ -1,5 +1,6 @@
 #### Summary
 Configured [[AD-DS]] on Windows Server 2019
+AD01 machine
 #### Setting up Windows Server 2019
 ##### Initial Setup
 * Start the VM 
@@ -65,7 +66,7 @@ Configured [[AD-DS]] on Windows Server 2019
 * Type Domain Admins into the object names to select box
 * Hit Check Names
 * Hit Ok 
-#### Setting up Workstation 
+#### Setting up Workstation (On WKS01)
 ##### Setting up DNS
 * Follow the steps at [[Setting Static IP]]
 * Set the Preferred DNS server to that of the ad01 server (10.0.5.5)
