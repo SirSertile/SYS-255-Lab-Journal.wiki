@@ -1,5 +1,5 @@
 #### Summary
-#### Setting up CentOS 
+#### Setting up CentOS on DHCP01
 ##### Setting up networking
 * Network settings located at /etc/sysconfig/network-scripts
 * Network settings for each interface are in the file ifcfg-interfacename. Change them as seen below
