@@ -34,7 +34,7 @@ This has to be done for each interface (LAN/WAN)
 * No IPv6
 * No LAN DHCP server
 * No HTTP
-#### Configuring Workstation
+#### Configuring Workstation (WKS01)
 ##### Setting IP 
 * Network and sharing center 
 * Right click on connection name
