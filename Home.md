@@ -15,6 +15,8 @@
 9/23/19 [[Lab 5]]
 * Set up Group Policy and Created Organizational Units on the AD01 machine.
 
+10/7/19 [[Lab 6]]
+
 ## Topics
 * [[Common Tasks ( Windows ) ]]
 * [[Common Tasks ( Linux ) ]]
