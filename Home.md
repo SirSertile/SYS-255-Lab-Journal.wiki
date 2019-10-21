@@ -16,6 +16,10 @@
 * Set up Group Policy and Created Organizational Units on the AD01 machine.
 
 10/7/19 [[Lab 6]]
+* Set up a File Server and SSH
+
+10/21/19 [[Lab 7]]
+
 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
