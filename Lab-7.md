@@ -11,13 +11,8 @@
 * Set the hostname to david-web
 * Add a user and define a password
 * use the usermod -aG command to add this user to the wheel group
-#### Setting up httpd
-* Use yum to install the httpd package
-##### Allowing services through the firewall 
-* `firewall-cmd --add-service=http --permanent`
-* `firewall-cmd --add-service=https --permanent`
-* `firewall-cmd --reload`
-* `firewall-cmd --list-all`
+#### Setting up Apache
+* [[Installing Apache]]
 ##### Making a fancy web screen
 * Enable and restart the httpd service
 * Comment out all the lines in the /etc/httpd/conf.d/welcome.conf file to disable the default page
