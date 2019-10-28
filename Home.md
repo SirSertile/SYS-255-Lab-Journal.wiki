@@ -19,7 +19,9 @@
 * Set up a File Server and SSH
 
 10/21/19 [[Lab 7]]
+* Set up Apache
 
+10/28/19 [[Lab 8]]
 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
