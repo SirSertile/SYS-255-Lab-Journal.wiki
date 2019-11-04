@@ -22,6 +22,10 @@
 * Set up Apache
 
 10/28/19 [[Lab 8]]
+* Bash Scripting
+
+11/4/19 [[Lab 9]]
+* Powershell
 
 ## Topics
 * [[Common Tasks ( Windows ) ]]
