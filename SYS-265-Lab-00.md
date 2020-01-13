@@ -35,7 +35,7 @@
 * Right Click on All Servers and select Add Servers
 * Select the server you want to add (AD01-david) and wait for it to add
 * Right click on the server and select Manage As and login using a login for the AD01 server.
-## Deliverable-Hunting
+## Deliverable 7
 * Looking for PTR records
   * I need to find PTR records on a separate machine 
   * [Get-DNSServerResourceRecord](https://docs.microsoft.com/en-us/powershell/module/dnsserver/get-dnsserverresourcerecord?view=win10-ps)
