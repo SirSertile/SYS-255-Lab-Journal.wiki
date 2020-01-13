@@ -27,3 +27,7 @@
 ## Setting up MGMT01
 * Join the domain
 * Install the following Features
+  * AD DS and AD LDS Tools
+  * DHCP Server Tools
+  * DNS Server Tools
+  * File Services Tools
