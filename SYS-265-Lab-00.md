@@ -42,9 +42,14 @@
   * Specify -ZoneName as the name of the reverse lookup zone (`5.0.10.in-addr.arpa`)
   * Specify that it is on a remote computer using -ComputerName, otherwise it will look for the DNS record on the local machine. 
 * [Test-NetConnection](https://docs.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=win10-ps)
-  * contains multiple tools for network connection testing 
+  * Contains multiple tools for network connection testing 
+  * SAK of network commands
+  * Provides in-depth details
     - Ping (`Test-NetConnection -InformationLevel "Detailed"`)
     - TCP test (`Test-NetConnection -Port 80 -InformationLevel "Detailed"`)
     - Route Tracing (`Test-NetConnection -TraceRoute`)
-
+* [Get-ADUser](https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-aduser?view=win10-ps)
+  * Used to find a specific user 
+  * `-Filter` flag is required, but can be set to wildcard (*) to find everything
+  * Uses Powershell Expression Language Syntax 
 
