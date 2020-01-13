@@ -18,6 +18,12 @@
 ## Setting up AD01 
 * Use `sconfig` to configure networking
 * Set windows update to manual only 
-## Installing AD on Server Core
+### Installing AD on Server Core
 * `cd` to `Windows/System32/en-US` and run `powershell.exe`
 * Run the command `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+## Joining Computer to Domain
+* Run the command `add-computer –domainname "YourDomainName"  -restart`
+* For some reason, setting the Default DNS to the AD01 server makes it work
+## Setting up MGMT01
+* Join the domain
+* Install the following Features
