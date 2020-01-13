@@ -31,3 +31,20 @@
   * DHCP Server Tools
   * DNS Server Tools
   * File Services Tools
+* __NOTE: you must wait for it to all install for the features to be available__
+* Right Click on All Servers and select Add Servers
+* Select the server you want to add (AD01-david) and wait for it to add
+* Right click on the server and select Manage As and login using a login for the AD01 server.
+## Deliverable-Hunting
+* Looking for PTR records
+  * I need to find PTR records on a separate machine 
+  * [Get-DNSServerResourceRecord](https://docs.microsoft.com/en-us/powershell/module/dnsserver/get-dnsserverresourcerecord?view=win10-ps)
+  * Specify -ZoneName as the name of the reverse lookup zone (`5.0.10.in-addr.arpa`)
+  * Specify that it is on a remote computer using -ComputerName, otherwise it will look for the DNS record on the local machine. 
+* [Test-NetConnection](https://docs.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=win10-ps)
+  * contains multiple tools for network connection testing 
+    - Ping (`Test-NetConnection -InformationLevel "Detailed"`)
+    - TCP test (`Test-NetConnection -Port 80 -InformationLevel "Detailed"`)
+    - Route Tracing (`Test-NetConnection -TraceRoute`)
+
+
