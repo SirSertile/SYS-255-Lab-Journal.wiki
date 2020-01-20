@@ -38,5 +38,18 @@
 # Deliverable Hunting 
 * What is SNMP
 * Forwarding DNS
-* 
+  - DNS needs to be forwarded through the DNS manager to function
+  - This way, if a name is not in local DNS, the DNS server knows where to ask for it 
+  - Think about Recursive DNS
+  - Under the DNS section of Server Manager, select DNS Manager on your desired server
+  - Right click on your the DNS server name and select Properties
+  - Select the Forwarders tab and select Edit 
+  - Add the desired DNS server, usually the Default Gateway
+  - Select it and move it to the top with the Up and Down buttons. 
+* `tcpdump`
+  - `tcpdump` is a command-line packet analyzer 
+  - Similar to wireshark
+  - `-F` flag outputs the result of `tcpdump` to a specified file
+  - `-AAA` flag outputs the packets as ASCII. Can read HTML pages and plaintext 
+  - `-c` flag exits `tcpdump` after a specified number of packets
 
