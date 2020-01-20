@@ -35,6 +35,12 @@
 * Right Click on All Servers and select Add Servers
 * Select the server you want to add (AD01-david) and wait for it to add
 * Right click on the server and select Manage As and login using a login for the AD01 server.
+## Important
+* If DNS is not forwarding, you need to set it up manually
+* Right click on the DNS server in DNS manager and select properties
+* Select forwarders
+* Add the address of your default gateway 
+* Move that address to the top of the stack
 ## Deliverable 7
 * Looking for PTR records
   * I need to find PTR records on a separate machine 
