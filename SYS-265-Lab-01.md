@@ -37,6 +37,18 @@
 * Restart the SNMP service
 # Deliverable Hunting 
 * What is SNMP
+  - SNMP is Simple Network Management Protocol
+  - SNMP has been in existence since 1988, and was initially used to monitor network devices like routers and switches
+  - SNMP now is used to monitor network devices and also edit configurations on them. 
+  - SNMP has two ways of identifying a stats from a device. 
+    * OID: Object IDentifier. It comes in the form of numbers separated by periods. 
+    * MIB: Management Information Base. This takes the form of characters separated by periods. Think of MIB like a name, whereas OID is an IP
+  - There are two methods of getting data from SNMP, polling and traps. 
+  - Polling is where a monitoring service asks for a specific OID/MIB, and receives a reply from the client.
+  - Traps are where a specific client sends an update to the monitoring service. 
+  - SNMP versions
+    * SNMP version 2 is most commonly used, but is not encrypted. Secured by a community name.
+    * SNMP version 3 is encrypted, and is secured by a username and password.
 * Forwarding DNS
   - DNS needs to be forwarded through the DNS manager to function
   - This way, if a name is not in local DNS, the DNS server knows where to ask for it 
