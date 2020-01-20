@@ -1,6 +1,7 @@
 # David's Tech Journal
 ## SYS-265 FA20
 1/13/20: [[SYS-265 Lab 00]] 
+
 1/20/20: [[SYS-265 Lab 01]] 
 ## SYS-255 FA19
 8/26/19: [[Lab 1]] 
