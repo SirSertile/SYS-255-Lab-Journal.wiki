@@ -13,3 +13,10 @@
 * Install Putty on MGMT01
 * SSH into nmon
 * `yum install net-snmp-utils net-snmp`
+### Configuring snmp
+* Copy the `/etc/snmp/snmpd.conf` into a backup file
+* `sudo systemctl enable snmpd & sudo systemctl restart snmpd `
+* Check the status of the snmpd service and debug any errors
+* `firewall-cmd --add-service=snmp --permanent`
+* `firewall-cmd --reload`
+
