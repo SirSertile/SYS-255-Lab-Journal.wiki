@@ -14,6 +14,10 @@
 * `nagioshostcfgcreator.sh` takes one of two flags when being run.
   - `-c` performs first time setup. Always run this first. This creates a directory for host files and alters the nagios config to take these files into account
   - `-h <IP>` uses a provided IP and DNS to create a host.cfg file. This requires DNS is working, otherwise something will definitely break. Provide it with a properly formatted IP of whatever host machine you're looking to monitor, and it should work right
+* This will only monitor basic external services, not any internal states of the machine
+# Setting up In-depth monitoring
+## Windows 
+## Linux/Unix
 ### Installing NRPE on NMON01
 * NRPE ( Nagios Remote Plugin Executor ) allows Nagios to monitor private services on a Linux/Unix machine. 
 * Public services, like HTTP can be monitored by Nagios as they are open to the outside, but private resources and services, like disk % occupied need NRPE to be checked.
