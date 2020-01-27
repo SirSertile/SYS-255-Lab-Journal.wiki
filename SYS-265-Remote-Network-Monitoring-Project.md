@@ -17,6 +17,13 @@
 * This will only monitor basic external services, not any internal states of the machine
 # Setting up In-depth monitoring
 ## Windows 
+### Configuring Firewall to allow Pings
+* Left configured as default, Windows rejects pings. 
+* Use the Windows Firewall with Advanced Security window and enable the File and Printer Sharing (Echo Request - ICMPv4-In)
+### Installing NCPA 
+* On your Windows endpoint, download NCPA from [nagios](https://www.nagios.org/ncpa/)
+* On your Nagios server, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagiosncpainstall.sh` to download the autoinstaller
+* Run the bash script as sudo to install ncpa_listener.py 
 ## Linux/Unix
 ### Installing NRPE on NMON01
 * NRPE ( Nagios Remote Plugin Executor ) allows Nagios to monitor private services on a Linux/Unix machine. 
