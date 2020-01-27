@@ -28,4 +28,5 @@
 * Run the bash script as sudo to install ncpa_listener.py 
 ## Linux/Unix
 ### Installing NCPA
-* On your Linux/Unix endpoint, run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nagiosncpainstall.sh
+* On your Linux/Unix endpoint, run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/ncpa.rpm` to download the .rpm file
+* Use `sudo yum localinstall ncpa.rm -y` to install ncpa
