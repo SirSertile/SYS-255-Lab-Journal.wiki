@@ -31,5 +31,6 @@
 ### Installing NRPE on the Nagios Server
 * On your monitoring host run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpeinstall.sh` to download the autoinstaller
 * Run the bash script as sudo to install the NRPE monitoring host
+### Installing NRPE on the Linux endpoint
 * On your Linux endpoint, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpehostinstall.sh` to download the autoinstaller
 * Run the bash script as sudo to install the NRPE daemon
