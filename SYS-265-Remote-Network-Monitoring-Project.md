@@ -27,6 +27,6 @@
 * On your Nagios server, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nagiosncpainstall.sh` to download the autoinstaller
 * Run the bash script as sudo to install ncpa_listener.py 
 ## Linux/Unix
-### Installing NCPA
-* On your Linux/Unix endpoint, run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/ncpa.rpm` to download the .rpm file
-* Use `sudo yum localinstall ncpa.rm -y` to install ncpa
+### Installing NRPE on the Nagios Server
+* On your monitoring host run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpeinstall.sh` to download the autoinstaller
+* Run the bash script as sudo to install the NRPE host
