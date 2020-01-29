@@ -22,6 +22,7 @@
 ### Configuring Firewall to allow Pings
 * Left configured as default, Windows rejects pings. 
 * Use the Windows Firewall with Advanced Security window and enable the File and Printer Sharing (Echo Request - ICMPv4-In)
+* This allows the Windows host to respond to alive-checks from the Nagios Server.
 ### Installing NCPA 
 * On your Windows endpoint, download NCPA from [nagios](https://www.nagios.org/ncpa/)
 * On your Nagios server, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nagiosncpainstall.sh` to download the autoinstaller
@@ -29,4 +30,6 @@
 ## Linux/Unix
 ### Installing NRPE on the Nagios Server
 * On your monitoring host run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpeinstall.sh` to download the autoinstaller
-* Run the bash script as sudo to install the NRPE host
+* Run the bash script as sudo to install the NRPE monitoring host
+* On your Linux endpoint, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpehostinstall.sh` to download the autoinstaller
+* Run the bash script as sudo to install the NRPE daemon
