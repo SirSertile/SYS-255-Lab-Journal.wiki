@@ -34,3 +34,7 @@
 ### Installing NRPE on the Linux endpoint
 * On your Linux endpoint, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpehostinstall.sh` to download the autoinstaller
 * Run the bash script as sudo to install the NRPE daemon
+# Using Nagios
+* To use Nagios, visit `http://(Server's IP)/nagios`
+* The host information is under the Hosts tab
+* The services tab gives more details about the services running on each computer from NCPA and NRPE on your hosts
