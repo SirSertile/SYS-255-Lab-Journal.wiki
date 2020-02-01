@@ -34,6 +34,27 @@
 ### Installing NRPE on the Linux endpoint
 * On your Linux endpoint, run the `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/nrpehostinstall.sh` to download the autoinstaller
 * Run the bash script as sudo to install the NRPE daemon
+# Setting up Nagios Email Alerts 
+* On your monitoring host run the command `wget https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/nagios/Install.sh` to download the autoinstaller
+* Run the bash script as sudo to install the functionality for email alerts.
+## Setting up SSMTP
+* Create a burner gmail account to send alerts using google's Gmail SMTP framework 
+* Run these commands to make sure no other mailers are running 
+  - `sudo systemctl stop sendmail`
+  - `sudo systemctl stop postfix`
+* Open the /etc/ssmtp/ssmtp.conf file. 
+  - Required fields: 
+  - root=burneraccount@gmail.com
+  - mailhub=smtp.gmail.com:587
+  - RewriteDomain=gmail.com
+  - Hostname=localhost.localdomain
+  - UseTLS=YES
+  - UseSTARTTLS=Yes
+  - TLS_CA_File=/etc/pki/tls/certs/ca-bundle.crt
+  - AuthUser=burneraccount@gmail.com
+  - AuthPass=burneraccountpassword
+  - AuthMethod=LOGIN
+###### NOTE: Substitute your burner account's credentials for burneraccount@gmail.com and burneraccountpassword
 # Using Nagios
 * To use Nagios, visit `http://(Server's IP)/nagios`
 * The host information is under the Hosts tab
