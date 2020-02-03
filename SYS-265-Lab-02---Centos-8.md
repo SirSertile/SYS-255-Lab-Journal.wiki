@@ -29,7 +29,8 @@
   - `systemctl status cockpit`
 * Cockpit runs on TCP port 9090, so you can visit this in a web browser and login with credentials. 
 ### Managing multiple machines with cockpit
-* Cockpit does NOT come default with cockpit-dashboard
+* Cockpit does NOT come default with the ability to manage multiple machines.
+* This requires the cockpit-dashboard package
 * `yum install -y cockpit-dashboard`
 * Make sure to install cockpit on the remote host you want to manage
   - `yum install -y cockpit` 
