@@ -12,11 +12,11 @@
 ### Changing the Static IP with nmcli
 * `nmcli connection modify` shortens to `nmcli con mod` 
 * Commands to set up a static IP
-  - `nmcli con mod (interface) ipv4.method manual1
-  - `nmcli con mod eth1 ipv4.address (IPv4 address with CIDR in slash notation)`
-  - `nmcli con mod eth1 ipv4.gateway (gateway IP)`
-  - `nmcli con mod eth1 ipv4.dns (DNS address)`
-  - `nmcli con mod eth1 autoconnect yes`
+  - `nmcli con mod (interface) ipv4.method manual`
+  - `nmcli con mod (interface) ipv4.address (IPv4 address with CIDR in slash notation)`
+  - `nmcli con mod (interface) ipv4.gateway (gateway IP)`
+  - `nmcli con mod (interface) ipv4.dns (DNS address)`
+  - `nmcli con mod (interface) autoconnect yes`
 * Lower and raise the interface to lock in changes 
   - `nmcli con down eth1`
   - `nmcli con up eth1`
