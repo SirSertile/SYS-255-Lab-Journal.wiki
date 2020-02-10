@@ -10,5 +10,5 @@
 addresses: [comma separated IP addresses, with CIDR in slash notation]
 gateway4: GATEWAY_IP
 nameservers:
-addresses: [comma separated IP addresses]
+    addresses: [comma separated IP addresses]
 ```
