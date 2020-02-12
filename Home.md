@@ -12,6 +12,8 @@
 
 2/11/20: [[SYS-265 Docker Project]]
 
+2/11/20: [[SYS-265 Docker Project 2]]
+
 ## SYS-255 FA19
 8/26/19: [[Lab 1]] 
 * Used Vsphere to configure a Win10 and Opensense VMs. The firewall bridged two networks, 10.0.5.0/24(WAN) and 10.0.17.0/24(LAN). The Win10 machine was behind the firewall. All this was protected from the outer internet by another firewall.
