@@ -1,6 +1,6 @@
 # Summary
-* Drupal frontend
-* Mysql backend
+* Drupal frontend to interact with the user.
+* Mysql 5.7 backend to store the data to display on Drupal.
 ## Installing Drupal
 * Run the script [wordpress install script](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/drupal/drupalinstall.sh).
 * Open your browser and access localhost:80 to configure drupal.
