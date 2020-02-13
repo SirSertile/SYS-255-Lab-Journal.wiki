@@ -1,5 +1,5 @@
 # Summary
-* Jira Service Desk is a frontend helpdesk ticketing system.
+* Jira is a frontend software development and business management software similar to Trello. 
 * Runs on a backend of MySQL 5.7 
 ## Things to set up first
 * Get an Atlassian account. This will come in handy later for generating a license for Jira Service Desk
