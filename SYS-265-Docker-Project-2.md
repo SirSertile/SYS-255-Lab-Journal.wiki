@@ -12,8 +12,10 @@
 * There is already a user with the username and password jira. Feel free to change the password. 
 * Run the command 
 
-```GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER,INDEX on <JIRADB>.* TO '<USERNAME>'@'<JIRA_SERVER_HOSTNAME>' IDENTIFIED BY '<PASSWORD>';
-flush privileges;```
+```
+GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER,INDEX on <JIRADB>.* TO '<USERNAME>'@'<JIRA_SERVER_HOSTNAME>' IDENTIFIED BY '<PASSWORD>';
+flush privileges;
+```
 
 ## Finishing up
 * The atlassian account will be used when installing to create a trial license for Jira Helpdesk
