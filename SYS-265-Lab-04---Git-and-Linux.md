@@ -1,5 +1,6 @@
 # Summary
 * Used git to upload files to a remote repo 
+* Created a script to automatically enable passwordless SSHing.
 ## Using Git
 ### Git Clone
 * Creates a copy of a remote repo on the local machine
