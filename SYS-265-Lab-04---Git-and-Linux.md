@@ -23,3 +23,10 @@
 * $1 refers to the first argument passed. 
   - This is simple argument handling. If you want more complex handling, check out `getopts`
 * `wget -O` allows you to rename a file when downloaded.
+### Key magic 
+* To allow passwordless SSH login, you have to generate a private key on the system you are trying to login **from**.
+  - `ssh-keygen -t rsa -C "<some name>"
+* Find a way to transfer the public key, which ends with a .pub extension to the system you are trying to login **to**. Solutions include:
+  - Github
+  - `scp` 
+* Append the key to the /etc/ssh/sshd_config for the user you want to log into.
