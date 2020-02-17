@@ -5,7 +5,8 @@
 * Creates a copy of a remote repo on the local machine
 * `git clone <remote url>`
 ### Git Pull 
-* Pulls down from a remote repo
+* Syncs the local repo with a remote repo
+* Remote -> Local
 * `git pull`
 ### Git Add
 * Adds files to the commit. Select them by name.
@@ -18,6 +19,10 @@
 ### Git Checkout
 * Reverts all changes since the last pull
 * `git checkout .`
+### Git Push
+* The files are stored on the local repo until you run git push
+* Git push syncs the remote repo with the local repo
+* Local -> Remote
 ## Secured SSH
 * Install and run the [script](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/linux/centos7/secure-ssh.sh)
 * $1 refers to the first argument passed. 
