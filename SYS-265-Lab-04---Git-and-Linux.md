@@ -23,6 +23,7 @@
 * The files are stored on the local repo until you run git push
 * Git push syncs the remote repo with the local repo
 * Local -> Remote
+* `git push`
 ## Secured SSH
 * Install and run the [script](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/linux/centos7/secure-ssh.sh)
 * $1 refers to the first argument passed. 
