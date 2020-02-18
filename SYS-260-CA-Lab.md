@@ -10,7 +10,7 @@
 * Allow port 22 through the firewall
 * Make sure SSHD is running
 ### Generate a cert request
-* `openssl req -newkey rsa:2048 -keyout <keyfilename> -out <csrname>
+* `openssl req -newkey rsa:2048 -keyout <keyfilename> -out <csrname>`
 * Openssl request 
 ### Transferring file to CA
 * Send the file using SCP to the CA
