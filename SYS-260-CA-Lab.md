@@ -20,10 +20,10 @@
 * su - 
 * echo 1000 > serial
 * Create /etc/pki/CA/index.txt
-* `openssl genrsa -des3 -out <CA key name.key>
+* `openssl genrsa -des3 -out <CA key name.key>`
 * Creates the private key for the CA
 * Create the X509 certificate
-* openssl req -new -x509 -key <CA key name> -out <certname.pem>
+* `openssl req -new -x509 -key <CA key name> -out <certname.pem>`
 * Send the .crt file and private/cakey.pem to the web server with scp
 ## Setting up HTTPS
 * Install mod_ssl
