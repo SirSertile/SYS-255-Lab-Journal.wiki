@@ -43,3 +43,24 @@
        firewalld_enable: true
     roles:
     - mariuszczyz.centos_apache
+* Run your playbook
+ - `ansible-playbook -i inventory.txt roles/apache.yml`
+* You still have to allow port 80 through the firewall and create a basic html page at /var/www/html
+## Setting up for Ansible on a Windows Host
+* Run this command to download a script to install ansible
+ - `wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1`
+* Run this command to allow the file to be run
+ - `Unblock-File .\ansible.ps1
+* Run the file with the verbose flag
+ - `.\ansible.ps1 -Verbose`
+* Set up your inventory file 
+```
+[windows]
+<windows hostname>
+[windows:vars]
+ansible_user:<user that is Admin on target machine>
+ansible_connection=winrm
+ansible_winrm_server_cert_validation=ignore
+ansible_winrm_transport=ntlm
+ansible_winrm_port=5986
+
