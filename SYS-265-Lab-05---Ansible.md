@@ -43,6 +43,7 @@
        firewalld_enable: true
     roles:
     - mariuszczyz.centos_apache
+
 * Run your playbook
  - `ansible-playbook -i inventory.txt roles/apache.yml`
 * You still have to allow port 80 through the firewall and create a basic html page at /var/www/html
@@ -64,3 +65,5 @@ ansible_winrm_server_cert_validation=ignore
 ansible_winrm_transport=ntlm
 ansible_winrm_port=5986
 
+* Run this command to make sure you can ping your windows host
+ - `ansible windows -i inventory.txt -m win_ping --ask-pass -vvv`
