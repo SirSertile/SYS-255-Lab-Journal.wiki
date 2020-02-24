@@ -47,7 +47,7 @@
     - mariuszczyz.centos_apache
 ```
 
-* [Playbook](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/ansible/windows_software.yml)
+* [Playbook](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/ansible/apache.yml)
 * Run your playbook
   - `ansible-playbook -i inventory.txt roles/apache.yml`
 * You still have to allow port 80 through the firewall and create a basic html page at /var/www/html
@@ -71,3 +71,4 @@ ansible_winrm_port=5986
 ```
 * Run this command to make sure you can ping your windows host
   - `ansible windows -i inventory.txt -m win_ping --ask-pass -vvv`
+* Download the playbook [here](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/ansible/windows_software.yml)
