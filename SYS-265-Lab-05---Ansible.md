@@ -24,6 +24,7 @@
     ansible
     | roles
       | inventory.txt
+
 * Useful commands
  - `mkdir -p ansible/roles`
 * Enter the hostnames of your machines into inventory.txt
@@ -43,6 +44,7 @@
        firewalld_enable: true
     roles:
     - mariuszczyz.centos_apache
+
 
 * Run your playbook
  - `ansible-playbook -i inventory.txt roles/apache.yml`
