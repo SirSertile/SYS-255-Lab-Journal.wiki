@@ -12,6 +12,7 @@ addresses: [comma separated IP addresses, with CIDR in slash notation]
 gateway4: GATEWAY_IP
 nameservers:
     addresses: [comma separated IP addresses]
+    search: [search domains separated by commas]
 ```
 
 * Once the file has been saved, run ``sudo netplan apply``
