@@ -20,10 +20,11 @@
   - `ssh-copy-id /home/<username>/.ssh/id_rsa.pub deployer@<target machine>`
 ### Set up ansible 
 * Create this directory structure: 
-   ```
+```
     ansible
     | roles
       | inventory.txt
+```
 
 * Useful commands
  - `mkdir -p ansible/roles`
@@ -44,7 +45,7 @@
        firewalld_enable: true
     roles:
     - mariuszczyz.centos_apache
-
+```
 
 * Run your playbook
  - `ansible-playbook -i inventory.txt roles/apache.yml`
@@ -66,6 +67,6 @@ ansible_connection=winrm
 ansible_winrm_server_cert_validation=ignore
 ansible_winrm_transport=ntlm
 ansible_winrm_port=5986
-
+```
 * Run this command to make sure you can ping your windows host
  - `ansible windows -i inventory.txt -m win_ping --ask-pass -vvv`
