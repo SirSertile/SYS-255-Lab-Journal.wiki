@@ -13,6 +13,13 @@
 * Use pip to install the wheel, pywinrm, and pywinrm[kerberos] python packages
   - `sudo pip install wheel pywinrm pywinrm[kerberos]`
 ### Set up SSH to the target machines
-* Create a SSH key with `ssh-keygen -t rsa`
+* Create a SSH key 
+  - `ssh-keygen -t rsa`
 * Use ssh-copy-id to copy it to the target machines
   - `ssh-copy-id /home/<username>/.ssh/id_rsa.pub deployer@<target machine>`
+### Set up ansible 
+* Create this directory structure: 
+   ```ansible
+    | roles
+      | inventory.txt```
+     
