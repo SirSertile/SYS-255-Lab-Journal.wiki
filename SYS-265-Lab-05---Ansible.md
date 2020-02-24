@@ -27,7 +27,7 @@
 ```
 
 * Useful commands
- - `mkdir -p ansible/roles`
+  - `mkdir -p ansible/roles`
 * Enter the hostnames of your machines into inventory.txt
 ### Installing Apache with Ansible
 * Categorize a machine as apache.
