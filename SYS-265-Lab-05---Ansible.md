@@ -19,7 +19,9 @@
   - `ssh-copy-id /home/<username>/.ssh/id_rsa.pub deployer@<target machine>`
 ### Set up ansible 
 * Create this directory structure: 
-   ```ansible
+   ```
+    ansible
     | roles
-      | inventory.txt```
+      | inventory.txt
+```
      
