@@ -47,6 +47,7 @@
     - mariuszczyz.centos_apache
 ```
 
+* [Playbook](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/ansible/windows_software.yml)
 * Run your playbook
   - `ansible-playbook -i inventory.txt roles/apache.yml`
 * You still have to allow port 80 through the firewall and create a basic html page at /var/www/html
