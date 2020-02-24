@@ -16,6 +16,8 @@
 
 2/17/20: [[SYS-265 Lab 04 - Git and Linux]]
 
+2/24/20: [[SYS-265 Lab 05 - Ansible]]
+ 
 ## SEC-260 SP20
 
 2/17/20: [[SYS-260 CA Lab]]
