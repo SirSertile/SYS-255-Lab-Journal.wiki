@@ -25,8 +25,8 @@
 * Select Add Namespace
 * Select your management server by name
 * Name the new namespace dfsshare
- - On this step, choose the edit settings option
- - Select All users have Read and Write Permissions
+  - On this step, choose the edit settings option
+  - Select All users have Read and Write Permissions
 * Wait for your namespace to be created. 
 * Create a folder in the namespace by right clicking on your share and selecting new folder
 * Name the folder SYS265
