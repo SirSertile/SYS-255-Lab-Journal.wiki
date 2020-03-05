@@ -19,6 +19,8 @@
 2/24/20: [[SYS-265 Lab 05 - Ansible]]
 
 3/2/20: [[SYS-265 Lab 06 - DFS]] 
+
+3/5/20: [[SYS-265 Network Storage Project]]
 ## SEC-260 SP20
 
 2/17/20: [[SYS-260 CA Lab]]
