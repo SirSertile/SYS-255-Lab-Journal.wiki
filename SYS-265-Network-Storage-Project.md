@@ -14,6 +14,9 @@
 * Add the DNS server role
 * Change the hostname and restart the computer
 * Install Putty
+##### Setting up User Accounts
+* Create a Domain Admin account
+* Create a Domain User account
 #### Setting up DNS forwarding
 * If DNS is not forwarding, you need to set it up manually
 * Right click on the DNS server in DNS manager and select properties
