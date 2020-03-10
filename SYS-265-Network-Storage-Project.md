@@ -12,10 +12,12 @@
 * Set the default gateway to 10.0.5.2
 * Add the AD Domain Services role 
 * Add the DNS server role
+* Add the DHCP server role
 * Change the hostname and restart the computer
 * Install Putty
-##### Setting up User Accounts
+#### Setting up User Accounts
 * Create a Domain Admin account
+* Make sure to add the Domain Admin account to the Domain Admins group
 * Create a Domain User account
 #### Setting up DNS forwarding
 * If DNS is not forwarding, you need to set it up manually
@@ -23,3 +25,16 @@
 * Select forwarders
 * Add the address of your default gateway
 * Move that address to the top of the stack
+#### Setting up DHCP
+* Set up a DHCP zone 
+* 10.0.5.100 - 254
+* Set up the correct DHCP options 
+### Setting up Workstation
+* Make sure to change the name and join the domain 
+## Setting up Network Managed Storage
+### Network Architecture Overview
+* INSERT DIAGRAM
+* You need 3 centos boxes 
+  - mmaster 
+  - mlog
+  - mchunk
