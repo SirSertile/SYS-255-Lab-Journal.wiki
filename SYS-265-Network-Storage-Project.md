@@ -33,7 +33,7 @@
 * Make sure to change the name and join the domain 
 ## Setting up Network Managed Storage
 ### Network Architecture Overview
-* INSERT DIAGRAM
+![Architecture Image](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/DavidSerateNetworkStorage.jpg?raw=true)
 * You need 3 centos boxes 
   - mmaster 
   - mlog
