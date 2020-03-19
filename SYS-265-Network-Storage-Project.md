@@ -33,8 +33,12 @@
 * Make sure to change the name and join the domain 
 ## Setting up Network Managed Storage
 ### Network Architecture Overview
-![Architecture Image](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/DavidSerateNetworkStorage.jpg?raw=true)
+![Architecture Image](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/documentation/DavidSerateNetworkStorage.jpg?raw=true)
 * You need 3 centos boxes 
   - mmaster 
   - mlog
   - mchunk
+* Add a user with sudo privileges to each of them
+* Run [this script](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/autojoin.sh) to autojoin to the domain
+  - Make sure to specify a domain admin user with the -u flag
+  - Make sure to specify a domain with the -d flag
