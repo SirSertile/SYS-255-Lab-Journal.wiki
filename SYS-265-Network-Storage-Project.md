@@ -34,11 +34,38 @@
 ## Setting up Network Managed Storage
 ### Network Architecture Overview
 ![Architecture Image](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/documentation/DavidSerateNetworkStorage.jpg?raw=true)
-* You need 3 centos boxes 
-  - mmaster 
-  - mlog
-  - mchunk
+* You need 3 centos boxes with the according hostnames and IPs
+  - mfsmaster : 10.0.5.10
+    * Note: It is very important to moosefs that the master is named mfsmaster in DNS.
+  - mfslog : 10.0.5.11
+  - mfschunk : 10.0.5.12
+* Network them with the correct default gateway, DNS, etc. 
+  - Create corresponding DNS entries on the AD-DS server
+  - Make sure they are on the LAN network!
 * Add a user with sudo privileges to each of them
-* Run [this script](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/autojoin.sh) to autojoin to the domain
+#### Domain Joining
+* Run [this script](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/autojoin.sh?raw=true) to autojoin to the domain
+  - What does this script do?
+    * This installs these packages: realmd samba samba-common oddjob oddjob-mkhomedir sssd
+    * It attempts a domain join to the domain specified by -d with the user specified with -u 
+    * It then adds the Domain Admins group to the list of sudoers in Centos
+  - For quick access, you can wget tiny.cc/zvillz
   - Make sure to specify a domain admin user with the -u flag
   - Make sure to specify a domain with the -d flag
+* Now, you can SSH in from your server and not touch your boxes at all
+* Make sure to wget [this script](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/moose/moosefsinstall.sh) for the next step and name it moosefsinstall.sh.
+  - You can also `wget -O moosefsinstall.sh tiny.cc/12mllz`
+  - This script adds the key stored [here](https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS)
+  - This script adds the [moosefs repo](http://ppa.moosefs.com/MooseFS-3-el7.repo)
+### Setting up mfsmaster
+* Using the moosefsinstall previously downloaded, run it with the -m flag.
+* This specifies it is the master server.
+* This installs the following packages
+### Setting up mfschunk
+* Using the moosefsinstall previously downloaded, run it with the -m flag.
+* This specifies it is the master server.
+* This installs the following packages
+### Setting up mfslog 
+* Using the moosefsinstall previously downloaded, run it with the -m flag.
+* This specifies it is the master server.
+* This installs the following packages
