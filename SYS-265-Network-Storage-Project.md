@@ -59,13 +59,16 @@
   - This script adds the [moosefs repo](http://ppa.moosefs.com/MooseFS-3-el7.repo)
 ### Setting up mfsmaster
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
-* This specifies it is the master server.
+* This specifies it as the master server.
 * This installs the following packages
+  - `moosefs-master moosefs-cgi moosefs-cgiserv moosefs-cli`
 ### Setting up mfschunk
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
-* This specifies it is the master server.
+* This specifies it as the chunk server.
 * This installs the following packages
+  - `moosefs-chunkserver`
 ### Setting up mfslog 
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
-* This specifies it is the master server.
+* This specifies it as the metalog server.
 * This installs the following packages
+  - `moosefs-metalogger`
