@@ -65,13 +65,19 @@
   - `moosefs-master moosefs-cgi moosefs-cgiserv moosefs-cli`
 * This also copies the mfsmaster.cfg.sample and mfsexports.cfg.sample and renames them as .cfg files in the /etc/mfs directory
 * Use systemctl to enable and restart the `moosefs-master` service
-* Use systemctl to enable and restart the `moosefs-cgiserv` service
+* Run the command `mfscgiserv` to start the service.
+#### Set up the firewall
 * Add the http service to the firewall
 * Add the following tcp ports to the firewall
   - 9425
   - 9419
   - 9420
   - 9421
+* Refresh the firewall
+#### Checking the functionality of mfscgiserv
+* Visit 10.0.5.10:9425 to check the web interface
+* Under the servers tab, you can check to see if your other servers are recognized.
+* If it doesn't work, check your firewall, and run the `mfscgiserv` command again
 #### Editing config files
 ##### Editing mfsexport.cfg
 * Add a line that says `(IP address of your network)/(CIDR subnet mask) / rw,alldirs,admin,maproot=0:0
