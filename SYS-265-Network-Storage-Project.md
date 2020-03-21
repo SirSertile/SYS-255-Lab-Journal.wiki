@@ -58,10 +58,17 @@
   - This script adds the key stored [here](https://ppa.moosefs.com/RPM-GPG-KEY-MooseFS)
   - This script adds the [moosefs repo](http://ppa.moosefs.com/MooseFS-3-el7.repo)
 ### Setting up mfsmaster
+#### Initial install
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
 * This specifies it as the master server.
 * This installs the following packages:
   - `moosefs-master moosefs-cgi moosefs-cgiserv moosefs-cli`
+* This also copies the mfsmaster.cfg.sample and mfsexports.cfg.sample and renames them as .cfg files in the /etc/mfs directory
+* Use systemctl to enable and restart the `moosefs-master` service.
+#### Editing config files
+##### Editing mfsexport.cfg
+* Add a line that says `<IP address of your network>/<CIDR subnet mask> / rw,alldirs,admin,maproot=0:0
+* This is a very basic config that allows everyone on your network to mount this drive and have read/write controls. 
 ### Setting up mfschunk
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
 * This specifies it as the chunk server.
