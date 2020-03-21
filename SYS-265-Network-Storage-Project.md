@@ -66,17 +66,25 @@
 * This also copies the mfsmaster.cfg.sample and mfsexports.cfg.sample and renames them as .cfg files in the /etc/mfs directory
 * Use systemctl to enable and restart the `moosefs-master` service
 * Use systemctl to enable and restart the `moosefs-cgiserv` service
+* Add the http service to the firewall
+* Add the following tcp ports to the firewall
+  - 9425
+  - 9419
+  - 9420
+  - 9421
 #### Editing config files
 ##### Editing mfsexport.cfg
 * Add a line that says `(IP address of your network)/(CIDR subnet mask) / rw,alldirs,admin,maproot=0:0
 * This is a very basic config that allows everyone on your network to mount this drive and have read/write controls
-### Setting up mfschunk
-* Using the moosefsinstall previously downloaded, run it with the -m flag
-* This specifies it as the chunk server.
-* This installs the following packages:
-  - `moosefs-chunkserver`
 ### Setting up mfslog 
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
 * This specifies it as the metalog server.
 * This installs the following packages:
   - `moosefs-metalogger`
+* This also copies the mfsmetalogger.cfg.sample and renames it as a .cfg file in the /etc/mfs directory
+* Use systemctl to enable and restart the `moosefs-metalogger` service
+### Setting up mfschunk
+* Using the moosefsinstall previously downloaded, run it with the -m flag
+* This specifies it as the chunk server.
+* This installs the following packages:
+  - `moosefs-chunkserver`
