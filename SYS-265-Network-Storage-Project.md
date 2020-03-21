@@ -67,7 +67,7 @@
 * Use systemctl to enable and restart the `moosefs-master` service.
 #### Editing config files
 ##### Editing mfsexport.cfg
-* Add a line that says `<IP address of your network>/<CIDR subnet mask> / rw,alldirs,admin,maproot=0:0
+* Add a line that says `(IP address of your network)/(CIDR subnet mask) / rw,alldirs,admin,maproot=0:0
 * This is a very basic config that allows everyone on your network to mount this drive and have read/write controls. 
 ### Setting up mfschunk
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
