@@ -39,6 +39,7 @@
     * Note: It is very important to moosefs that the master is named mfsmaster in DNS.
   - mfslog : 10.0.5.11
   - mfschunk : 10.0.5.12
+    * Make sure this one has an additional hard disk for storage. 
 * Network them with the correct default gateway, DNS, etc. 
   - Create corresponding DNS entries on the AD-DS server
   - Make sure they are on the LAN network!
@@ -94,3 +95,26 @@
 * This specifies it as the chunk server.
 * This installs the following packages:
   - `moosefs-chunkserver`
+#### Setting up the second drive
+* Use `lsblk` to determine which drive is used for data storage. 
+* For this example, we are going to use /dev/sdb/ as our drive
+* Run the command `parted --align optimal /dev/sdb/`
+* In the parted prompt, run these commands
+```
+mklabel gpt
+mkpart mfschunks1 0% 100%
+```
+* Install the xfsprogs package
+* Format the new drive with xfs
+  - `mkfs.xfs /dev/sdb1`
+* Open /etc/fstab and add this line
+  - `/dev/sdb1   /mnt/mfschunks1   xfs   defaults   0   0`
+* Add the /mnt/mfschunks1 drive and mount it 
+* Run these commands to allow Moosefs to own and access the drive
+  - `chown mfs:mfs /mnt/mfschunks1`
+  - `chmod 770 /mnt/mfschunks1`
+* Add this line to /etc/mfs/mfshdd.cfg
+  - `/mnt/mfschunks1`
+* Enable the moosefs-chunkserver 
+* To start it, run the command `mfschunkserver start`
+
