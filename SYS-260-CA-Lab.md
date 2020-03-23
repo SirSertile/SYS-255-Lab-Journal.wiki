@@ -27,6 +27,7 @@
 * Creates the private key for the CA
 * Create the X509 certificate
 * `openssl req -new -x509 -key <cakey.pem> -out <cacert.pem>`
+* Sign the 
 * Send the .crt file and private/cakey.pem to the web server with scp
 ## Setting up HTTPS
 * Install mod_ssl
