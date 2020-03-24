@@ -80,8 +80,8 @@
 * Under the servers tab, you can check to see if your other servers are recognized.
 * If it doesn't work, check your firewall, and run the `mfscgiserv` command again
 #### Editing config files
-##### Editing mfsexport.cfg
-* Add a line that says `(IP address of your network)/(CIDR subnet mask) / rw,alldirs,admin,maproot=0:0
+##### Editing mfsexports.cfg
+* Add a line that says `(IP address of your network)/(CIDR subnet mask) / rw,alldirs,admin,maproot=0:0`
 * This is a very basic config that allows everyone on your network to mount this drive and have read/write controls
 ### Setting up mfslog 
 * Using the moosefsinstall previously downloaded, run it with the -m flag.
@@ -122,14 +122,15 @@ mkpart mfschunks1 0% 100%
 #### Centos 7
 * Install these packages 
   - `fuse fuse-devel moosefs-client`
-* Create a mount point
-  - `mkdir -p /mnt/mfs`
-  - `mfsmount /mnt/mfs -H mfsmaster`
+* Create a mount point in /var/www/html
+  - `cd /var/www/html`
+  - `mkdir -p ./mfsmount`
+  - `mfsmount ./mfsmount -H mfsmaster`
 * Create a basic HTML file in a new folder at /mnt/mfs/html
 * Set up a basic web server
    - Install httpd
    - Enable httpd as a service
    - Open port 80 in the firewall
-   - In /etc/httpd/conf/httpd.conf change the DocumentRoot to /mnt/mfs/html
    - Restart the httpd service
+   - Create a basic page at index.html and refer to resources stored in ./mfsmount 
 
