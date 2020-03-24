@@ -117,4 +117,5 @@ mkpart mfschunks1 0% 100%
   - `/mnt/mfschunks1`
 * Enable the moosefs-chunkserver 
 * To start it, run the command `mfschunkserver start`
-
+### Joining Network Managed Storage
+#### 
