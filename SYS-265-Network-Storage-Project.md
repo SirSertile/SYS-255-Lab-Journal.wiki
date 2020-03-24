@@ -95,6 +95,7 @@
 * This specifies it as the chunk server.
 * This installs the following packages:
   - `moosefs-chunkserver`
+* Open up port 9422/tcp
 #### Setting up the second drive
 * Use `lsblk` to determine which drive is used for data storage. 
 * For this example, we are going to use /dev/sdb/ as our drive
@@ -117,5 +118,18 @@ mkpart mfschunks1 0% 100%
   - `/mnt/mfschunks1`
 * Enable the moosefs-chunkserver 
 * To start it, run the command `mfschunkserver start`
-### Joining Network Managed Storage
-#### 
+### Using
+#### Centos 7
+* Install these packages 
+  - `fuse fuse-devel moosefs-client`
+* Create a mount point
+  - `mkdir -p /mnt/mfs`
+  - `mfsmount /mnt/mfs -H mfsmaster`
+* Create a basic HTML file in a new folder at /mnt/mfs/html
+* Set up a basic web server
+   - Install httpd
+   - Enable httpd as a service
+   - Open port 80 in the firewall
+   - In /etc/httpd/conf/httpd.conf change the DocumentRoot to /mnt/mfs/html
+   - Restart the httpd service
+
