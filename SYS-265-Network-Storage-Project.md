@@ -33,7 +33,7 @@
 * Make sure to change the name and join the domain 
 ## Setting up Network Managed Storage
 ### Network Architecture Overview
-![Architecture Image](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/moose/documentation/DavidSerateNetworkStorage.jpg?raw=true)
+![Architecture Image](https://raw.githubusercontent.com/SirSertile/SYS-255-Lab-Journal/master/moose/DavidSerateNetworkStorage.JPG)
 * You need 3 centos boxes with the according hostnames and IPs
   - mfsmaster : 10.0.5.10
     * Note: It is very important to moosefs that the master is named mfsmaster in DNS.
