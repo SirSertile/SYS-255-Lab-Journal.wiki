@@ -21,3 +21,11 @@
 ## Setting up auto-install of Putty with Group Policy
 * Set up a share on mgmt01 and add the putty .msi install file
 * Install the Group Policy Management feature on the mgmt01 machine.
+* Open up the Group Policy Management tool.
+* Traverse the tree to your SoftwareDeploy OU
+* Add a new GPO and name it Deploy SW
+* In the right hand pane, right click your Deploy SW GPO and select edit.
+* Traverse the tree to find Software Installation
+  - Computer Configuration > Software Settings > Software Installation
+* Right click and select New > Package...
+* Locate your putty .msi install file on your mgmt01 fileshare. 
