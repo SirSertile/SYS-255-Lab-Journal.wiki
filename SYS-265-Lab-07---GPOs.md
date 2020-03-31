@@ -18,3 +18,6 @@
     * `Set-ADOrganizationalUnit -ProtectedFromAccidentalDeletion $False`
   - Remove the actual OU
     * `Remove-ADOrganisationalUnit -Identity (LDAP name)`
+## Setting up auto-install of Putty with Group Policy
+* Set up a share on mgmt01 and add the putty .msi install file
+* Install the Group Policy Management feature on the mgmt01 machine.
