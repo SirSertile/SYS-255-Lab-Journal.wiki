@@ -18,7 +18,7 @@
   - Creates a VLAN with the associated number
   - You can use the ```name (name)``` to name the newly created VLAN
 ## Assigning VLANs
-* ```(config)interface range FastEthernet 0/(start)-(stop)`` 
+* ```(config)interface range FastEthernet 0/(start)-(stop)``` 
   - This selects a range of interfaces to configure
   - Command line looks like ```(router name)(config-if-range)```
   - Once you have selected interfaces, use either of the next commands to assign it as a trunk or access port
