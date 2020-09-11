@@ -1,7 +1,8 @@
 # David's Tech Journal
 ## SEC-350 FA20
 9/4/20: [[SEC-350 Routing and DMZ]]
-9/11/20
+
+9/11/20: [[SEC-350 Logging]]
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 ## SYS-265 SP20
