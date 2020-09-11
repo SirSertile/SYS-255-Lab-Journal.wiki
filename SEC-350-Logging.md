@@ -50,3 +50,13 @@ Sets up custom logging.
   - ```set service ssh listen-address 10.0.17.150```
 * Commit and save
 
+## Creating a named admin SSH user
+* Enter configure mode
+* Run this command 
+  - ```set system login user (user) authentication plaintext-password (password)```
+* You do not need give your new account admin privileges, as they are automatically sudo
+* Go to the box you want to SSH from
+* Generate an SSH key 
+  - ```ssh-keygen -t rsa -f $HOME/.ssh/id_rsa```
+* Transfer the ssh key to your vyos machine 
+  - ```ssh-copy-id -i $HOME/.ssh/id_rsa.pub (username)@(IP of vyos)```
