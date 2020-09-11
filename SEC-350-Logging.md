@@ -32,3 +32,21 @@ Sets up custom logging.
   - ```./splunk enable boot-start```
 * Allow splunk through the firewall
 * Test the functionality by visiting the log01 machine's port 8000 with a web browser on rw01
+## Setting up splunk
+* Create an index called remote-syslog
+* Settings > Data Inputs 
+* Files & Directories > New Local File & Directory 
+* Select the file or directory to monitor to be the /var/log/remote-syslog directory
+* Select the source type to be Operating System > linux_messages_syslog
+* Set the Segment Number to 4
+* Set the index to remote-syslog
+
+## Setting up SSH on fw01
+* Change the default password
+  - ```configure```
+  - ```set system login user (user) authentication plaintext-password (password)```
+* Commit and save
+* Set vyos to listen to an address
+  - ```set service ssh listen-address 10.0.17.150```
+* Commit and save
+
