@@ -48,6 +48,11 @@ Sets up custom logging.
 * Commit and save
 * Set vyos to listen to an address
   - ```set service ssh listen-address 10.0.17.150```
+* Set vyos to have more verbose logging
+  - ```set service ssh loglevel VERBOSE```
+* Set vyos to send logs for authorization on a debug level
+  - ```set system syslog host (log server IP) facility auth level debug```
+* This logs accepted logins
 * Commit and save
 
 ## Creating a named admin SSH user
