@@ -5,6 +5,8 @@
 9/11/20: [[SEC-350 Logging]]
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
+
+9/15/20: [[NET-330 DHCP]]
 ## SYS-265 SP20
 1/13/20: [[SYS-265 Lab 00]] 
 
