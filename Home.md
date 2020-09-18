@@ -3,6 +3,9 @@
 9/4/20: [[SEC-350 Routing and DMZ]]
 
 9/11/20: [[SEC-350 Logging]]
+
+9/18/20: [[SEC-350 Segmentation]]
+
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 
