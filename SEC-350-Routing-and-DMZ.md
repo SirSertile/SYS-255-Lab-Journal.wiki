@@ -56,11 +56,11 @@ Working with VyOs
 ### Setting up web-01
 * Make sure the VM is on the DMZ network
 * Create a new sudo user named david
-
-```adduser david
+```
+adduser david
 passwd david
-usermod -aG david```
-
+usermod -aG david
+```
 * Set up the network with nmtui
   - Change the hostname to web01-david
   - Default gateway is your DMZ interface at 172.16.50.2
