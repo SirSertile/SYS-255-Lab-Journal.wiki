@@ -12,7 +12,6 @@ Sets up custom logging.
 * Check on the log01 box, and you should now have a custom directory tree for your logs from each specific machine. '
 ## Setting up authpriv logging on web01
 * Add a line that says ```authpriv.* @172.16.50.5``` to the config file you created in ```/etc/rsyslog.d/```
-* Add a line that says ```auth.* @172.16.50.5``` to the config file you created in ```/etc/rsyslog.d/```
 * Use rw01 to **fail** to ssh in to web01 
 ## Setting up authpriv logging on fw01
 * Enter this command
