@@ -21,8 +21,8 @@ set nat source rule 15 translation address masquerade
 ```
 * Set up DNS forwarding 
 ```
-set service dns forwarding listen-address 172.16.50.2
-set service dns forwarding allow-from 172.16.50.0/29
+set service dns forwarding listen-address 172.16.200.2
+set service dns forwarding allow-from 172.16.200.0/28
 ```
 * Commit, save, and exit.
 ## Setting up fw-mgmt
@@ -38,6 +38,8 @@ set service dns forwarding allow-from 172.16.50.0/29
   - ```set protocols static route 0.0.0.0/0 next-hop 172.16.150.2```
 * Set the name server to fw01's LAN interface
   - ```set system name-server 172.16.150.2```
+* Set the hostname.
+  - ```set system host-name fw-mgmt```
 * Commit, save, and exit
 ## Moving log01 to the MGMT network
 ### Configuring log01
@@ -61,3 +63,38 @@ authpriv.* @172.16.200.10
   - ```set system syslog host 172.16.200.10 facility authpriv level info```
   - ```set system syslog host 172.16.200.10 facility auth level info```
 * Commit, save, and exit
+## Enabling networking in MGMT
+* Create NAT source rules
+```
+set nat source rule 10 description “NAT FROM MGMT TO LAN”
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.200.0/28
+set nat source rule 10 translation address masquerade
+```
+* Set up DNS forwarding for the MGMT Network.
+```
+set service dns forwarding listen-address 172.16.200.2
+set service dns forwarding allow-from 172.16.50.0/29
+set system name-server 172.16.150.2 
+```
+## Set a static route from DMZ to MGMT 
+* Enter configure mode on the fw01 box
+* Run this command
+  - ```set protocols static route 172.16.200.0/28 next-hop 172.16.150.3```
+* Commit, save, and exit
+
+## Enabling logging for fwmgmt
+* Enter configure mode on fwmgmt
+* Run these commands 
+   - ```set system syslog host 172.16.200.10 facility authpriv level info```
+   - ```set system syslog host 172.16.200.10 facility auth level info```
+
+
+## Setting up MGMT01
+* Make sure this is on the MGMT box
+* mgmt01 is a Windows Server box 
+* Set a static IP address
+  - IP Address: 172.16.200.11
+  - Netmask: 255.255.255.240
+  - Gateway & DNS: 172.16.200.2
+* Add a local Admin account
