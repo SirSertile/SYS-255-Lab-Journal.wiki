@@ -12,6 +12,8 @@
 9/8/20: [[NET-330 Subnet Design]]
 
 9/15/20: [[NET-330 DHCP]]
+
+9/22/20: [[NET-330 Extended Lab + DNS]]
 ## SYS-265 SP20
 1/13/20: [[SYS-265 Lab 00]] 
 
