@@ -109,8 +109,8 @@ set firewall name LAN-to-MGMT rule 10 description "Allows rsyslog logs in"
 ```
 * Create a rule to accept all incoming traffic associated with an established connection 
 ```
-set firewall name MGMT-to-LAN rule 1 action accept
-set firewall name MGMT-to-LAN rule 1 state established enable
+set firewall name LAN-to-MGMT rule 1 action accept
+set firewall name LAN-to-MGMT rule 1 state established enable
 ```
 * Create a rule to allow pings to log01
 ```
