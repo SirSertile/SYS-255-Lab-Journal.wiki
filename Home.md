@@ -8,6 +8,8 @@
 
 9/19/20: [[SEC-350 Standardizing Time]]
 
+9/25/20: [[SEC-350 Network Firewalls 1]]
+
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 
