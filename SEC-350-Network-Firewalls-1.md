@@ -119,3 +119,5 @@ set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 20 protocol icmp
 set firewall name LAN-to-MGMT rule 20 description "Allows icmp pings in"
 ```
+* Create a firewall rule to allow MGMT network out unconditionally.
+  - ```set firewall name MGMT-to-LAN rule 1 action accept```
