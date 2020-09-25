@@ -1,4 +1,6 @@
 # Summary
+Properly begin locking down the firewalls, first configuring fw01, and then fw-mgmt
+# Initial setup
 ## Ensuring ping connectivity between hosts
 * rw01 can ping and browse to web01
 * web01 can ping wks01
