@@ -13,6 +13,8 @@
 9/25/20: [[SEC-350 Tunnels and Port Forwarding]]
 
 9/25/20: [[SEC-350 Web Proxies]]
+
+9/25/20: [[SEC-350 Windows Logging]]
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 
