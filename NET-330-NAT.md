@@ -21,4 +21,11 @@
     * 0.0.255.255 is the inverse of 255.255.0.0
 * Assign pool and access rule 
    - ```ip nat inside source list (access-list number) pool (pool name) overload```
- 
+# Using Simulation Mode
+* Simulation mode displays each packet in the righthand window and allows you to trace their path through the network
+  - Useful for seeing routing in action
+  - You can select packets and see their layer to layer details, which is useful for NAT 
+* If it is going too slowly, use the skip button
+* Filter packets so you only see the relevant ones
+  - Filter for ICMP if you are looking at pings
+  - Filter for BOOTP if you are looking for DHCP
