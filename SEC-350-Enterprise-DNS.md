@@ -33,9 +33,17 @@ set service dns forwarding allow-from 172.16.50.0/29
 set service dns forwarding allow-from 172.16.150.0/24
 set service dns forwarding listen-address 172.16.50.2
 set service dns forwarding listen-address 172.16.150.2
-set service dns forwarding domain sec350.local server 172.16.200.11
+set service dns forwarding domain 200.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 50.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 150.16.172.in-addr.arpa server 172.16.200.11
 ```
-* As long as ```show service dns``` shows the forwarding and listen addresses correctly, you just need to input ```set service dns forwarding domain sec350.local server 172.16.200.11```
+* Commit and save
+* As long as ```show service dns``` shows the forwarding and listen addresses correctly, you just need to input 
+```
+set service dns forwarding domain 200.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 50.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 150.16.172.in-addr.arpa server 172.16.200.11
+```
 ## Setting up fw-mgmt
 * We have to set up forwarding for fw01 so it will send packets to the dns server
 * On fw-mgmt input these
@@ -43,5 +51,33 @@ set service dns forwarding domain sec350.local server 172.16.200.11
 set service dns forwarding allow-from 172.16.200.0/28
 set service dns forwarding listen-address 172.16.200.2
 set service dns forwarding domain sec350.local server 172.16.200.11
+set service dns forwarding domain 200.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 50.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 150.16.172.in-addr.arpa server 172.16.200.11
 ```
-* As long as ```show service dns``` shows the forwarding and listen address correctly, you just need to input ```set service dns forwarding domain sec350.local server 172.16.200.11```
+* Commit and save
+* As long as ```show service dns``` shows the forwarding and listen address correctly, you just need to input
+```
+set service dns forwarding domain 200.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 50.16.172.in-addr.arpa server 172.16.200.11
+set service dns forwarding domain 150.16.172.in-addr.arpa server 172.16.200.11
+```
+### fw-mgmt rules
+* No nslookups will work from the outside yet, as you cannot get *in* from the outside of the  mgmt network to inside with a DNS request.
+* nslookups from servers inside of the mgmt network should succeed.
+* Create a new firewall rule 
+```
+set firewall name LAN-to-MGMT rule 30 description "Allows DNS requests in"
+set firewall name LAN-to-MGMT rule 30 action accept
+set firewall name LAN-to-MGMT rule 30 protocol tcp_udp
+set firewall name LAN-to-MGMT rule 30 destination address mgmt01-david.sec350.local
+set firewall name LAN-to-MGMT rule 30 destination port 53
+set firewall name LAN-to-MGMT rule 30 source address fw01-david.sec350.local
+``` 
+## Changing rsyslog to rely on DNS
+* You have to change these settings on proxy01 and web01
+* Replace the IPs in /etc/rsyslog.d/sec350.conf with the appropriate names
+* Restart rsyslog
+
+
+ 
