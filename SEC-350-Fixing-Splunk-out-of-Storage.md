@@ -9,5 +9,5 @@
 * Run the ```write``` or ```w``` command
 * Exit the utility
 ### Formatting the partition
-* **Run ```lsblk``` again to make absolutely sure you know the right partition name**
+* **Run** ```lsblk``` **again to make absolutely sure you know the right partition name**
 * Run the command ```mkfs.ext4 (partition name)```
