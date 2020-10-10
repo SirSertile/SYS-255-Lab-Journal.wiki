@@ -18,3 +18,7 @@
 ```
 (partition name)         (filesystem location to mount to)       ext4    defaults     0 0
 ```
+* Save and exit the file
+* Create the filesystem location using the ```mkdir``` command
+* Tell the computer to re-read the fstab file with this command
+  - ```mount -a```
