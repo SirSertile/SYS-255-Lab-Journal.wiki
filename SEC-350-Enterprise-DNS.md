@@ -78,6 +78,7 @@ set firewall name LAN-to-MGMT rule 30 source address fw01-david.sec350.local
 * You have to change these settings on proxy01 and web01
 * Replace the IPs in /etc/rsyslog.d/sec350.conf with the appropriate names
 * Restart rsyslog
-
-
- 
+## Allowing SSH through to DMZ from LAN 
+* This is on fw01
+```
+set firewall name LAN-to-DMZ rule 30 description "Allows SSH through"
