@@ -22,3 +22,9 @@
 * Create the filesystem location using the ```mkdir``` command
 * Tell the computer to re-read the fstab file with this command
   - ```mount -a```
+### Creating a directory for Splunk
+* ```cd``` to the new directory you created
+* Create a directory for splunk
+* Change the owner to the splunk user 
+  - ```chown splunk (splunk directory)
+* 
