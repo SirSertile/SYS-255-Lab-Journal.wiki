@@ -26,5 +26,16 @@
 * ```cd``` to the new directory you created
 * Create a directory for splunk
 * Change the owner to the splunk user 
-  - ```chown splunk (splunk directory)
-* 
+  - ```chown splunk (new splunk directory)```
+* Stop the splunk service
+  - ```systemctl stop splunk```
+* Run this command
+  - ```cp -rp /opt/splunk/var/lib/* (new splunk directory)```
+* ```cd``` to /opt/splunk/etc
+* Open splunk-launch.conf with your favorite text editor
+* Change the line that says SPLUNK_DB to point to your new location of your splunk database directory
+* Run the command ```unset splunk```
+* Start the splunk service
+ 
+
+
