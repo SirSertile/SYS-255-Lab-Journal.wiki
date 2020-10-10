@@ -9,5 +9,10 @@
 * Run the ```write``` or ```w``` command
 * Exit the utility
 ### Formatting the partition
-* **Run** ```lsblk``` **again to make absolutely sure you know the right partition name**
+* **Run** ```lsblk``` **again to make absolutely sure you know the right partition name, otherwise you may brick your system**
 * Run the command ```mkfs.ext4 (partition name)```
+### Mounting the new partition
+* **Run** ```lsblk``` **again to make absolutely sure you know the right partition name, otherwise you may brick your system**
+* Open /etc/fstab in the text editor of your choice, as root. 
+* Create a new line that should read like this
+```(partition name)         (filesystem location to mount to)       ext4    defaults     0 0```
