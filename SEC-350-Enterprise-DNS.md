@@ -85,6 +85,7 @@ set firewall name LAN-to-DMZ rule 30 description "Allows SSH through"
 set firewall name LAN-to-DMZ rule 30 action accept
 set firewall name LAN-to-DMZ rule 30 destination address 172.16.50.3
 set firewall name LAN-to-DMZ rule 30 destination port 22
+set firewall name LAN-to-DMZ rule 30 protocol tcp
 set firewall name LAN-to-DMZ rule 30 source address 172.16.200.11
 ```
 * Commit and save
