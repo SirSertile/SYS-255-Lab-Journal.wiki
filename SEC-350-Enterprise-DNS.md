@@ -82,3 +82,8 @@ set firewall name LAN-to-MGMT rule 30 source address fw01-david.sec350.local
 * This is on fw01
 ```
 set firewall name LAN-to-DMZ rule 30 description "Allows SSH through"
+set firewall name LAN-to-DMZ rule 30 action accept
+set firewall name LAN-to-DMZ rule 30 destination address web01-david.sec350.local
+set firewall name LAN-to-DMZ rule 30 destination port 22
+set firewall name LAN-to-DMZ rule 30 source address mgmt01-david.sec350.local
+```
