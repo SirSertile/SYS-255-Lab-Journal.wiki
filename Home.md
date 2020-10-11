@@ -20,6 +20,8 @@
 
 10/9/20: [[SEC-350 Fixing Splunk out of Storage]]
 
+10/11/20: [[SEC-350 Adding wget through proxy]]
+
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 
