@@ -46,7 +46,10 @@ set firewall name DMZ-to-WAN rule 10 destination port 80
   - ```sudo yum -y install squid```
 * Enable and restart the squid service
 * Add squid to the firewall
-  - ```sudo firewall-cmd --add-service=squid --permanent
+```
+sudo firewall-cmd --add-service=squid --permanent
+sudo firewall-cmd --reload
+```
 * Edit the ```/etc/squid/squid.conf``` to have these lines
 ```
 access_log syslog:local7.info
