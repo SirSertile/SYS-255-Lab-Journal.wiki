@@ -70,9 +70,9 @@ set service dns forwarding domain 150.16.172.in-addr.arpa server 172.16.200.11
 set firewall name LAN-to-MGMT rule 30 description "Allows DNS requests in"
 set firewall name LAN-to-MGMT rule 30 action accept
 set firewall name LAN-to-MGMT rule 30 protocol tcp_udp
-set firewall name LAN-to-MGMT rule 30 destination address mgmt01-david.sec350.local
+set firewall name LAN-to-MGMT rule 30 destination address 172.16.200.11
 set firewall name LAN-to-MGMT rule 30 destination port 53
-set firewall name LAN-to-MGMT rule 30 source address fw01-david.sec350.local
+set firewall name LAN-to-MGMT rule 30 source address 172.16.150.2
 ``` 
 ## Changing rsyslog to rely on DNS
 * You have to change these settings on proxy01 and web01
@@ -83,8 +83,8 @@ set firewall name LAN-to-MGMT rule 30 source address fw01-david.sec350.local
 ```
 set firewall name LAN-to-DMZ rule 30 description "Allows SSH through"
 set firewall name LAN-to-DMZ rule 30 action accept
-set firewall name LAN-to-DMZ rule 30 destination address web01-david.sec350.local
+set firewall name LAN-to-DMZ rule 30 destination address 172.16.50.3
 set firewall name LAN-to-DMZ rule 30 destination port 22
-set firewall name LAN-to-DMZ rule 30 source address mgmt01-david.sec350.local/
+set firewall name LAN-to-DMZ rule 30 source address 172.16.200.11
 ```
 * Commit and save
