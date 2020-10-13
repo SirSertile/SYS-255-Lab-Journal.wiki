@@ -30,6 +30,8 @@
 9/22/20: [[NET-330 Extended Lab + DNS]]
 
 9/29/20: [[NET-330 NAT]]
+
+10/13/20: [[NET-330 OSPF]]
 ## SYS-265 SP20
 1/13/20: [[SYS-265 Lab 00]] 
 
