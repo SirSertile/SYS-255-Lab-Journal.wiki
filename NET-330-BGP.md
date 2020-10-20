@@ -11,3 +11,6 @@
 * Set this up in configure-router mode
   - ```network (network address) mask (netmask as dotted decimal)```
 * This tells neighboring networks which networks are behind the router.
+### OSPF Network Advertisement
+* Set this up in configure-router mode
+  - ```redistribute ospf (ospf number)```
