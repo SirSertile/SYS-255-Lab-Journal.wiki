@@ -8,3 +8,9 @@
 * Set the name of the forest to be sec350.local
 * Set a DSRM password
   - Your DSRM password is your last-ditch account password. Make sure it is written down. 
+## Set up a Admin and Regular User
+* Create an OU and name it AppLocker
+* Create one named david-adm and one named david-reg
+* Add david-adm to the Domain Admins group
+* Add the david-reg user to the AppLocker OU
+## Domain Joining BTV-01
