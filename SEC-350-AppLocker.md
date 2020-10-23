@@ -14,3 +14,11 @@
 * Add david-adm to the Domain Admins group
 * Add the david-reg user to the AppLocker OU
 ## Domain Joining BTV-01
+* Set the default DNS to 172.16.150.5
+* Search for Computer
+* Select This PC
+* Select Change name/Add Domain
+* Select Change
+* Click the domain button and hit OK
+* Login with an admin account on the domain
+* Restart the workstation
