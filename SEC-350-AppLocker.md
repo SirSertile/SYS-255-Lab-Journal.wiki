@@ -42,12 +42,23 @@
   - This allows all microsoft programs
 * Name it Block EXEs and select Create
 ## Create AppLocker Rule to block by path
+* Right click and select Create Executable Rules
+* Select Deny
+* Select user as Everyone
+* Select Path
+* Delete the user name and replace it with a wildcard (*)
 ## Create AppLocker Rule to block by hash
+* Right click and select Create Executable Rules
+* Select Deny
+* Select user as Everyone
+* Select Hash
+* Download your application of choice and select it using select file or select folder
 ## Configuring Enforcement of AppLocker Rules
 * Select the AppLocker folder in the GPO Editor
 * Select Configure rule enforcement
 * Check the box labeled Configured for Executable Rules, and set the dropdown menu to Enforce Rules
 * Go back to the Group Policy Management window, right click on AppLocker, and select Enforced
+* Run ```gpupdate /force``` on btv01 to make sure group policies are updated.
 ## Enable Application Identity Service
 * Run the Services app and right click on the Application Identity
 * Do this to both your Domain Controller and the btv01 box
