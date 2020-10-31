@@ -74,7 +74,7 @@ set nat source rule 10 translation address masquerade
 * Set up DNS forwarding for the MGMT Network.
 ```
 set service dns forwarding listen-address 172.16.200.2
-set service dns forwarding allow-from 172.16.50.0/29
+set service dns forwarding allow-from 172.16.200.0/28
 set system name-server 172.16.150.2 
 ```
 ## Set a static route from DMZ to MGMT 
