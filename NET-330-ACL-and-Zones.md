@@ -5,9 +5,9 @@
 ## What is it
 * Allows to filter by source IP 
 ## Permit/Deny
-### By IP 
-### TCP/UDP
-### ICMP
+```
+(permit | deny) ([source-net] | host [source-ip]) (wildcard[optional]) 
+```
 ## Tips
 * There is an implicit ```deny all all``` as the last line 
 # Extended Access-List
@@ -17,8 +17,16 @@
 
 ## Permit/Deny
 ### By IP 
+```
+(permit | deny) ip ([source-net] | host [source-ip] | any) (wildcard[optional]) ([source-net] | host [source-ip] | any)
+```
 ### TCP/UDP
+```
+(permit | deny) (tcp | udp) ([source-net] | host [source-ip] (operator[port]) | any) (wildcard[optional]) ([source-net]| host [source-ip] (operator[port]) | any)
+```
 ### ICMP
+(permit | deny) icmp ([source-net] | host [source-ip] | any) (wildcard[optional]) ([source-net] | host [source-ip]| any)
+```
 ## Tips
 * There is an implicit ```deny ip all all``` as the last line 
 # Applying an Access-List
