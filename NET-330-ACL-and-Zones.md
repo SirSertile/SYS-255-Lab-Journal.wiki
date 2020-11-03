@@ -25,6 +25,7 @@
 (permit | deny) (tcp | udp) ([source-net] | host [source-ip] (operator[port]) | any) (wildcard[optional]) ([source-net]| host [source-ip] (operator[port]) | any)
 ```
 ### ICMP
+```
 (permit | deny) icmp ([source-net] | host [source-ip] | any) (wildcard[optional]) ([source-net] | host [source-ip]| any)
 ```
 ## Tips
