@@ -1,5 +1,7 @@
 # Summary 
 * Access Lists are used to create firewalls in Cisco IoS 
+* Remember to put a statement permitting all as the last rule if you are blocking IPs individually
+* There is an implicit ```deny all all``` as the final rule
 # Standard Access-List
 * [Reference](https://www.cisco.com/c/en/us/td/docs/app_ntwk_services/waas/waas/v401_v403/command/reference/cmdref/std_acl.pdf)
 ## What is it
