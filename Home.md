@@ -23,6 +23,9 @@
 10/11/20: [[SEC-350 Adding wget through proxy]]
 
 10/23/20: [[SEC-350 AppLocker]]
+
+11/6/20: [[SEC-350 Enterprise PKI]]
+
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 
