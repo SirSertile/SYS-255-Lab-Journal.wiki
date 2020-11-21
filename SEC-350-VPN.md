@@ -71,6 +71,7 @@ set firewall name (firewall name) enable-default-log
 ```
 * Set rule 1 on DMZ-to-VPN and LAN-to-VPN to allow established traffic
 * Set rule 10 on VPN-to-LAN to allow traffic to the splunk server on port 8000/tcp
+* Set rule 20 on VPN-to-LAN to allow traffic to srv01 on port 53/udp
 * Set rule 10 on VPN-to-DMZ to allow traffic to web01 on port 22/tcp to allow ssh
 ## Provisioning VPN Clients 
 * Create a directory for rw-david's certificates under /etc/pki/CA
