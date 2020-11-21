@@ -87,3 +87,21 @@ set firewall name (firewall name) enable-default-log
 * Sign the certificate 
   - ```openssl ca -in rw-david.csr -out rw-david.cert```
 ## Secure transfer of the certs 
+* Create a folder to move the certs into 
+* Copy the cacert.pem file into it 
+* Zip the folder
+  - ```zip -er client_keys.zip (folder of certs)```
+  - Remember to write down the password name 
+* scp the file to the SEC350 Class web server
+  - ```scp client_keys.zip (cyber.local login)@cyber.local@10.0.17.3```
+* ssh to the SEC350 Class web server to verify the files you sent exist on the server
+## Configuring VPN on rw01
+* Use scp to pull the files down from the SEC350 Class Web Server
+  - ```scp (cyber.local login)@cyber.local@10.0.17.3:~/client_keys.zip .```
+* Unzip the keys
+  - ```unzip client_keys.zip```
+  - Reference the password you created to lock the zip file
+* Open the Network Connections window and create a connection. Set the type to OpenVPN. 
+  - If OpenVPN is not an option, install network-manager-openvpn-gnome and then restart the network-manager service. 
+* Provide the appropriate information for the gateway 
+* Select the appropriate CA cert, user cert, and user key. 
