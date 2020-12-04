@@ -27,6 +27,8 @@
 11/6/20: [[SEC-350 Enterprise PKI]]
 
 11/20/20: [[SEC-350 VPN]]
+
+12/4/20: [[SEC-350 Zeek]]
 ## NET-330 FA20
 9/8/20: [[NET-330 Subnet Design]]
 
