@@ -59,4 +59,6 @@ sudo apt install zeek-lts
 * In the Splunk Web Interface go to Settings > Forwarding and Receiving 
 * Add a receiver on 9997/tcp
 * Use firewall-cmd to open 9997/tcp
-* Download the Splunk Add-on for Zeek aka Bro
+* Download the Splunk Add-on for Zeek aka Bro to the computer you are accessing the web interface from
+* Go into splunk and select Apps > Manage apps and then select Install app from file on the upper right
+* Create an index for zeek
