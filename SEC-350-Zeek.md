@@ -74,3 +74,4 @@ sudo apt install zeek-lts
   - ```splunk enable boot-start```
 * Add a forward server 
   - ```splunk add forward-server 172.16.200.3:9997```
+
