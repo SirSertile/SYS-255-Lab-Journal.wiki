@@ -62,3 +62,15 @@ sudo apt install zeek-lts
 * Download the Splunk Add-on for Zeek aka Bro to the computer you are accessing the web interface from
 * Go into splunk and select Apps > Manage apps and then select Install app from file on the upper right
 * Create an index for zeek
+## Setting up Universal Forwarder on zeek-david
+* Download the inputs.conf file and the splunkforwarder-8.0.5.deb file to your zeek system
+* Install splunkforwarder-8.0.5.deb
+  - ```splunkforwarder-8.0.5.deb```
+* Move input.conf to /opt/splunkforwarder/etc/system/local
+* Add the splunk forwarder to the path variable 
+* Start splunk 
+  - ```splunk start --accept-license```
+* Enable boot start
+  - ```splunk enable boot-start```
+* Add a forward server 
+  - ```splunk add forward-server 172.16.200.3:9997```
