@@ -33,3 +33,8 @@
   - Configures a specific vlan
 * ```ip address (IP of the router) (Netmask in dotted decimal)```
   - Sets the ip of the default gateway for the vlan being configured 
+## Switchport 
+* ```no switchport```
+  - Converts a switch port to a router style port
+* ```switchport```
+  - Converts a router style port to a switch style port
