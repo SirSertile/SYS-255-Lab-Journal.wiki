@@ -18,6 +18,7 @@ fping -g # Takes an IP list or subnet mask and network address
      # - scans all the ports
      # The ports can be a range or separated by commas
 -F # Picks common ports to scan
+-sV # Does more in depth scan on the services running to identify them
 ```
 ## Port Scan Types
 ```
