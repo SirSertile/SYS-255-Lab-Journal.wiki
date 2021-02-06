@@ -1,6 +1,7 @@
 # David's Tech Journal
 ## SEC-335 SP20
 2/11/21: [[SEC-335 Nmap]]
+
 2/4/21: [[SEC-335 Passive Recon Tools]]
 ## SEC-350 FA20
 9/4/20: [[SEC-350 Routing and DMZ]]
