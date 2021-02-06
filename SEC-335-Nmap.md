@@ -12,6 +12,7 @@
 ``` 
 arpdiscover -r # Uses ARP to find hosts on the network 
 fping -g # Takes an IP list or subnet mask and network address
+```
 ## Port Scanning
 ```
 -p # Allows you to specify the ports
