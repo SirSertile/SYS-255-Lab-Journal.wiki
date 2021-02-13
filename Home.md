@@ -1,5 +1,7 @@
 # David's Tech Journal
 ## SEC-335 SP20
+2/13/21: [[SEC-335 Nessus]]
+
 2/11/21: [[SEC-335 Nmap]]
 
 2/4/21: [[SEC-335 Passive Recon Tools]]
