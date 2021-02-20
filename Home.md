@@ -1,5 +1,7 @@
 # David's Tech Journal
 ## SEC-335 SP20
+2/25/21: [[SEC-335 Metasploit]]
+
 2/25/21: [[SEC-335 Wordlists and PW Guessing]]
 
 2/13/21: [[SEC-335 Nessus]]
