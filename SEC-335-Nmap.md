@@ -27,3 +27,9 @@ fping -g # Takes an IP list or subnet mask and network address
 -sT # Connect scan - tries to connect
 -sU # UDP scan
 ```
+## NMAP Scripts
+```
+-sC # Enables scripting mode 
+    # You can pass it a list of categories, filenames, or expressions
+```
+* (More in-depth knowledge)[https://nmap.org/book/nse-usage.html]
