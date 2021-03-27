@@ -8,7 +8,7 @@ cewl (webpage)
 ```
 # Custom wordlist parser 
 * Takes lists from cewl with the -c flag
-* (Link)[https://repl.it/@DavidSertile/OldfashionedLavenderMass#main.py]
+* [Link](https://repl.it/@DavidSertile/OldfashionedLavenderMass#main.py)
 # rsmangler
 ```
 rsmangler 
