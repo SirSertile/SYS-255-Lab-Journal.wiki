@@ -15,8 +15,22 @@ rsmangler
 -x (number) - Maximum word size
 -m (number) - Minimum word size
 -o (name) - file to output wordlist to 
--f (filename) - file to input words from 
+-f (filename) - file to input words from \
+```
+# Medusa
+```
+medusa
+-h - specifies the host 
+-H - Host file
+-u - username
+-U - Username file
+-p - password
+-P - Password file 
+-L - Parallelize login attempts (1 username per thread)
+-f - Stop after first successful login
 -M - Specifies the module name 
    SSH is for SSH logins
    HTTP is for HTTP logins
+
+medusa -h (target IP) -u (username) -P (password file) -L -M http
 ```
