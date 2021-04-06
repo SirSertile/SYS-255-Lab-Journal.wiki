@@ -1,5 +1,7 @@
 # David's Tech Journal
 ## SEC-335 SP20
+4/6/21: [[SEC-335 sqlmap]]
+ 
 3/26/21: [[SEC-335 PHP Web Shells]]
 
 3/19/21: [[SEC-335 John the Ripper]]
