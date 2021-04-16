@@ -1,6 +1,6 @@
 # David's Tech Journal
 ## SEC-335 SP20
-4/9/21: [[SEC-335 BEeF]]
+4/9/21: [[SEC-335 BEeF and Ettercap]]
 
 4/6/21: [[SEC-335 sqlmap]]
  
