@@ -4,3 +4,10 @@
 ## Setting up HA / VRRP
 * VRRP stands for Virtual Router Redundancy Protocol
 * [VYoS wiki reference](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)
+
+```
+set high-availability vrrp group (group name) vrid (ID #)
+set high-availability vrrp group (group name) interface (interface name)
+set high-availability vrrp group (group name) virtual-address (virtual address)
+```
+
