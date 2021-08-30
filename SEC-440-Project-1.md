@@ -11,6 +11,7 @@
 set high-availability vrrp group (group name) vrid (ID #)
 set high-availability vrrp group (group name) interface (interface name)
 set high-availability vrrp group (group name) virtual-address (virtual address)
+set high-availability vrrp group (group name) priority (priority level)
 ```
 * Create a separate WAN and LAN group and assign the appropriate virtual addresses and interfaces to them 
 ### Setting sync groups
