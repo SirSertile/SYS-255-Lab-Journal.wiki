@@ -1,6 +1,8 @@
 # DAY 1
+## Basic setup/networking of boxes
 * Assigned WAN/LAN interfaces and networked them as per [[SEC-440 System Inventory]]
 * Networked web01 as per [[SEC-440 System Inventory]]
+## Setting up Port Forwarding 
 ## Setting up HA / VRRP
 * VRRP stands for Virtual Router Redundancy Protocol
 * [VYoS wiki reference](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)
