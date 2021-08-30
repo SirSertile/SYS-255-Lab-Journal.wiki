@@ -3,6 +3,15 @@
 * Assigned WAN/LAN interfaces and networked them as per [[SEC-440 System Inventory]]
 * Networked web01 as per [[SEC-440 System Inventory]]
 ## Setting up Port Forwarding 
+* Port forward 80/tcp to 10.0.5.100:80
+```
+set nat destination rule 10 description "Port Forwarding HTTP from WAN to web01"
+set nat destination rule 10 destination port 80
+set nat destination rule 10 inbound-interface (WAN interface)
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address (web01 ip)
+```
+
 ## Setting up HA / VRRP
 * VRRP stands for Virtual Router Redundancy Protocol
 * [VYoS wiki reference](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)
