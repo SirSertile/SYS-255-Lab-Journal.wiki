@@ -2,6 +2,10 @@
 ## Basic setup/networking of boxes
 * Assigned WAN/LAN interfaces and networked them as per [[SEC-440 System Inventory]]
 * Networked web01 as per [[SEC-440 System Inventory]]
+## Setting up SSH on web01
+* Set PermitRootLogin to no
+
+### Adding MFA
 ## Setting up Port Forwarding 
 * Port forward 80/tcp to 10.0.5.100:80
 ```
@@ -11,7 +15,14 @@ set nat destination rule 10 inbound-interface (WAN interface)
 set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address (web01 ip)
 ```
-
+* Port forward 22/tcp to 10.0.5.100:22
+```
+set nat destination rule 11 description "Port Forwarding SSH from WAN to web01"
+set nat destination rule 11 destination port 80
+set nat destination rule 11 inbound-interface (WAN interface)
+set nat destination rule 11 protocol tcp
+set nat destination rule 11 translation address (web01 ip)
+```
 ## Setting up HA / VRRP
 * VRRP stands for Virtual Router Redundancy Protocol
 * [VYoS wiki reference](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)
