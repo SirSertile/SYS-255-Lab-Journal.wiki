@@ -1,4 +1,6 @@
 # David's Tech Journal
+## SEC-440 FA21
+* [[SEC-440 System Inventory]]
 ## SEC-335 SP20
 4/9/21: [[SEC-335 BEeF and Ettercap]]
 
