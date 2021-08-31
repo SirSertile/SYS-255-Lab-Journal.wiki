@@ -30,6 +30,16 @@ set nat destination rule 11 inbound-interface (WAN interface)
 set nat destination rule 11 protocol tcp
 set nat destination rule 11 translation address (web01 ip)
 ```
+## Setting up NAT masquerading
+* 
+
+```
+set nat source rule 10 description “NAT from LAN to WAN”
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+```
+
 ## Setting up HA / VRRP
 * VRRP stands for Virtual Router Redundancy Protocol
 * [VYoS wiki reference](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)
