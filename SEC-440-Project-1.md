@@ -6,6 +6,13 @@
 * Set PermitRootLogin to no
 
 ### Adding MFA
+## Setting a Default Route
+* Create a default route for all packets to the default gateway of 10.0.17.2
+
+```
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+```
+
 ## Setting up Port Forwarding 
 * Port forward 80/tcp to 10.0.5.100:80
 ```
