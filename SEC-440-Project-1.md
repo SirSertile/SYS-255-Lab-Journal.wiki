@@ -12,7 +12,12 @@
 ```
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 ```
-
+## Setting up DNS
+```
+set service name-server 10.0.17.2
+set service dns forwarding listen-address 10.0.5.1
+set service dns forwarding allow-from 10.0.5.0/24
+```
 ## Setting up Port Forwarding 
 * Port forward 80/tcp to 10.0.5.100:80
 ```
