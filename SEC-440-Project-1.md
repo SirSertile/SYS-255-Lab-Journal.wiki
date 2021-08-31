@@ -1,3 +1,8 @@
+# Table of Contents
+* [[Project 1 Reflection]]
+* [[Project 1 Testing]]
+* [[Project 1 Configuration]]
+# Project 1 Journal
 # DAY 1
 ## Basic setup/networking of boxes
 * Assigned WAN/LAN interfaces and networked them as per [[SEC-440 System Inventory]]
