@@ -6,6 +6,20 @@
 * Set PermitRootLogin to no
 
 ### Adding MFA
+* Install the ```epel-release``` yum package
+* Install the ```google-authenticator``` yum package
+* Run ```google-authenticator``` and set it up with your authenticator app
+* Add the following line to /etc/pam.d/sshd
+
+```
+auth required pam_google_authenticator.so
+```
+* Change the following line in /etc/ssh/sshd_config from no to yes
+
+```
+ChallengeResponseAuthentication yes
+```
+
 ## Setting a Default Route
 * Create a default route for all packets to the default gateway of 10.0.17.2
 
