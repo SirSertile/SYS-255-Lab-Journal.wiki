@@ -7,6 +7,7 @@
 ## Basic setup/networking of boxes
 * Assigned WAN/LAN interfaces and networked them as per [[SEC-440 System Inventory]]
 * Networked web01 as per [[SEC-440 System Inventory]]
+   * Install httpd and allow port 80 through the firewall
 ## Setting up SSH on web01
 * Set PermitRootLogin to no
 
