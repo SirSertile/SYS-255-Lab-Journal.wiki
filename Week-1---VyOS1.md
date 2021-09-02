@@ -1,3 +1,4 @@
+```
 set high-availability vrrp group LAN interface 'eth1'
 set high-availability vrrp group LAN priority '200'
 set high-availability vrrp group LAN virtual-address '10.0.5.1/24'
@@ -31,3 +32,4 @@ set service dns forwarding system
 set service ssh listen-address '0.0.0.0'
 set system host-name 'vyos'
 set system name-server '10.0.17.2'
+```
