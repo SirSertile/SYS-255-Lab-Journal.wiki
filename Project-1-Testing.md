@@ -1,5 +1,5 @@
 # Testing Week 1 Requirements
-1. xubuntu-wan trace to champlain.edu
+1.  xubuntu-wan trace to champlain.edu
 * ```tracepath -m 4 -b champlain.edu```
 2. xubuntu-lan trace to champlain.edu
 * ```tracepath -m 5 -b champlain.edu```
