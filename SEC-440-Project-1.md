@@ -47,6 +47,7 @@ set nat destination rule 10 destination port 80
 set nat destination rule 10 inbound-interface (WAN interface)
 set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address (web01 ip)
+set nat destination rule 10 translation port 80
 ```
 * Port forward 22/tcp to 10.0.5.100:22
 ```
@@ -57,8 +58,7 @@ set nat destination rule 11 protocol tcp
 set nat destination rule 11 translation address (web01 ip)
 ```
 ## Setting up NAT masquerading
-* 
-
+* This allows our hosts inside the LAN to access the WAN 
 ```
 set nat source rule 10 description “NAT from LAN to WAN”
 set nat source rule 10 outbound-interface eth0
