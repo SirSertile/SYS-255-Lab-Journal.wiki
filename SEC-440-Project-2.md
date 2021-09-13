@@ -12,3 +12,6 @@
   - Allowed port 80 through the firewall
 * Edited web01 
   - Set /var/www/html/index.html to read as web01
+* Set up ha1 & ha2 
+  - Networked to OPT network
+  - Networked as per the system inventory
