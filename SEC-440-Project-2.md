@@ -16,4 +16,21 @@
   - Networked to OPT network
   - Networked as per the system inventory
 ## VyOS setting up HA for the OPT network
-* Add group 20 with the name optgroup
+* Add an interface for opt
+* Check the MAC interface and set the hw-id 
+* Add vrrp group 20 with the name optgroup
+* Set the vrrp interface to eth2 
+* Set the virtual address to 10.0.6.1/24
+* Set the priority on vyos1 to 200
+* Set up NAT from OPT -> WAN
+```
+set nat source rule 10 description “NAT from OPT to WAN”
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.6.0/24
+set nat source rule 10 translation address masquerade
+```
+* Set up DNS forwarding to the OPT network
+```
+set service dns forwarding allow-from 10.0.6.0/24
+set service dns forwarding listen-address 10.0.6.1
+```
