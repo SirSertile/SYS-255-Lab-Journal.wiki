@@ -36,3 +36,8 @@ set service dns forwarding listen-address 10.0.6.1
 ```
 ## HAproxy
 * Installed HAproxy on ha1 and ha2
+* Read [this article](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/load_balancer_administration/install_haproxy_example1) 
+* Also read [this article](https://upcloud.com/community/tutorials/haproxy-load-balancer-ubuntu/)
+
+
+* STILL NEED TO SET UP THE AHHHHHHHHH KEEPALIVED AND POINT PORT FORWARDING ON VYOS TO THE REDUNDANT IP 
