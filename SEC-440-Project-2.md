@@ -62,7 +62,7 @@ sudo ufw allow http
 ```
 vrrp_instance ha_vrrp {
         state MASTER
-        interface eth0
+        interface ens160
         virtual_router_id 51
         priority 200
         advert_int 1
@@ -76,5 +76,10 @@ vrrp_instance ha_vrrp {
 }
 ```
 * Note: this config is for ha1. Set the priority lower for ha2 and also set state to backup. 
-* STILL NEED TO SET UP THE AHHHHHHHHH KEEPALIVED AND POINT PORT FORWARDING ON VYOS TO THE REDUNDANT IP 
-
+* Restart and enable the keepalived service
+## Setting up NAT
+* We have a single IP for our web servers through keepalived
+* Set this as the NAT address for our vyos boxes on port 80
+```
+set nat destination rule 10 translation address 10.0.6.10
+```
