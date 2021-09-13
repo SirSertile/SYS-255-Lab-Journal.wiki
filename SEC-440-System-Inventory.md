@@ -24,3 +24,15 @@
 ## web02
 * 10.0.5.101/24
 # OPT
+## vyos1-opt1
+* 10.0.6.2/24
+## vyos2-opt2
+* 10.0.6.3/24
+## virtual opt interface
+* 10.0.6.1/24
+## ha1
+* 10.0.6.11/24
+## ha2
+* 10.0.6.12/24
+## virtual ha interface
+* 10.0.6.10/24
