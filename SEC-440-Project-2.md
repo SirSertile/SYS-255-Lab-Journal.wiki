@@ -15,3 +15,5 @@
 * Set up ha1 & ha2 
   - Networked to OPT network
   - Networked as per the system inventory
+## VyOS setting up HA for the OPT network
+* Add group 20 with the name optgroup
