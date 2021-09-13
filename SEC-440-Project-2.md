@@ -34,3 +34,5 @@ set nat source rule 10 translation address masquerade
 set service dns forwarding allow-from 10.0.6.0/24
 set service dns forwarding listen-address 10.0.6.1
 ```
+## HAproxy
+* Installed HAproxy on ha1 and ha2
