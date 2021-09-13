@@ -55,7 +55,26 @@ backend http_back
 sudo ufw allow http
 ```
 ## keepalived
-
-
+* I read [this article](https://www.redhat.com/sysadmin/keepalived-basics)
+* Install keepalived 
+  - Keepalived uses the same vrrp setup as high-availability vrrp on VyOS, so this should feel familiar
+* Set up the config file at /etc/keepalived/keepalived.conf
+```
+vrrp_instance ha_vrrp {
+        state MASTER
+        interface eth0
+        virtual_router_id 51
+        priority 200
+        advert_int 1
+        authentication {
+              auth_type PASS
+              auth_pass (your super secret vrrp password)
+        }
+        virtual_ipaddress {
+              10.0.6.10/24
+        }
+}
+```
+* Note: this config is for ha1. Set the priority lower for ha2. 
 * STILL NEED TO SET UP THE AHHHHHHHHH KEEPALIVED AND POINT PORT FORWARDING ON VYOS TO THE REDUNDANT IP 
 
