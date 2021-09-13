@@ -49,4 +49,13 @@ backend http_back
     server web02 10.0.5.101:80 check
 ```
 * While configuring HAproxy, use tabs - *NOT SPACES*
+* Remember to enable and restart the haproxy service
+* Set up UFW 
+```
+sudo ufw allow http
+```
+## keepalived
+
+
 * STILL NEED TO SET UP THE AHHHHHHHHH KEEPALIVED AND POINT PORT FORWARDING ON VYOS TO THE REDUNDANT IP 
+
