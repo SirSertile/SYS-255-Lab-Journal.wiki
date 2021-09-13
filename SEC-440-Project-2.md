@@ -75,6 +75,6 @@ vrrp_instance ha_vrrp {
         }
 }
 ```
-* Note: this config is for ha1. Set the priority lower for ha2. 
+* Note: this config is for ha1. Set the priority lower for ha2 and also set state to backup. 
 * STILL NEED TO SET UP THE AHHHHHHHHH KEEPALIVED AND POINT PORT FORWARDING ON VYOS TO THE REDUNDANT IP 
 
