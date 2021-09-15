@@ -1,4 +1,4 @@
-# Testing Requirements/
+# Testing Requirements
 * On xubuntu-wan, curl your vyos virtual IP address.  This should take you to the active web server via a fully redundant link.
 * Bring down the active router
 * Repeat the curl test
