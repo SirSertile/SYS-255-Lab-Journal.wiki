@@ -3,6 +3,7 @@
 * [[SEC-440 System Inventory]]
 * [[SEC-440 Project 1]]
 * [[SEC-440 Project 2]]
+* [[SEC-440 Project 3]]
 ## SEC-335 SP20
 4/9/21: [[SEC-335 BEeF and Ettercap]]
 
