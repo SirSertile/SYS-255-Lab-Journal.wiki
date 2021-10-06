@@ -29,3 +29,6 @@ backend mysql_back
     server u1 10.0.6.21:3306 check
     server u2 10.0.6.22:3306 check
 ```
+* If you curl it & get a 503 error, that's a win. That means that there's no server able to handle the request, but that the haproxy goes somewhere! If it gives a connection refused error, it's actually broken. 
+## Install MySQL
+* Install MySQL.
