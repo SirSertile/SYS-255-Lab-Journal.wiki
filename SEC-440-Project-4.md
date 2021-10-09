@@ -77,3 +77,28 @@ START SLAVE;
 ## DAY 2.5 
 * Scrap the whole haproxy idea, we are trying keepalived now. 
 ![keepalived](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/keepalived.png?raw=true)
+## Install & Configure keepalived
+* Install keepalived with apt
+* Edit /etc/keepalived/keepalived.conf to contain these lines
+```
+vrrp_instance ha_vrrp {
+        state MASTER
+        interface ens160
+        virtual_router_id 55
+        priority 200
+        advert_int 1
+        authentication {
+              auth_type PASS
+              auth_pass (your super secret vrrp password)
+        }
+        virtual_ipaddress {
+              10.0.6.20/24
+        }
+}
+```
+* Note: this config is for u1. Set the priority lower for u2 and also set state to backup.
+* Restart and enable the keepalived service
+## Installing Drupal
+* [High availability](https://www.drupal.org/node/425990)
+* It'll be something behind the reverse proxy haproxy provides.
+* Install PHP and Composer
