@@ -29,7 +29,50 @@ backend mysql_back
     server u1 10.0.6.21:3306 check
     server u2 10.0.6.22:3306 check
 ```
-* If you curl it & get a 503 error, that's a win. That means that there's no server able to handle the request, but that the haproxy goes somewhere! If it gives a connection refused error, it's actually broken. 
+* If you curl it & get a 503 error, that's a win. That means that there's no server able to handle the request, but that the haproxy goes somewhere! If it gives a connection refused error, it's actually broken.  
 # DAY 2
 ## Install MySQL
-* Install MySQL.
+* Install MySQL with apt
+```
+sudo apt-get install mysql-server mysql-client
+```
+* Edit the /etc/mysql/mysql.cnf file on u1 and u2 to include these lines
+```
+[mysqld]
+bind-address    = 10.0.6.(21 or 22)
+server_id           = (1 or 2)
+log_bin             = /var/log/mysql/mysql-bin.log
+log_bin_index       = /var/log/mysql/mysql-bin.log.index
+relay_log           = /var/log/mysql/mysql-relay-bin
+relay_log_index     = /var/log/mysql/mysql-relay-bin.index
+expire_logs_days    = 10
+max_binlog_size     = 100M
+log_slave_updates   = 1
+auto-increment-increment = 2
+auto-increment-offset = 2
+```
+* Restart mysql and check if it is running with ss
+## Set up a user to replicate between mysql instances
+* This is where it gets a bit tricky. Create the user with the OTHER server's IP
+```
+CREATE USER 'replicauser'@'(other server's IP)'; 
+GRANT REPLICATION SLAVE ON *.* TO 'replicauser'@'(other server's IP)' IDENTIFIED BY '(password)';
+```
+## Defining master/slave servers
+* Because of how numbers work, u1 is going to be the master server and u2 will be the slave server for this tutorial. 
+* Run ```SHOW MASTER STATUS;``` on u1's mysql terminal. The File and Position info are important for the next step. 
+* On u2's mysql terminal run the following commands.
+```
+STOP SLAVE;
+CHANGE MASTER TO master_host='(Other server's IP)', master_port=3306, master_user='replicauser', master_log_file='(File from other server)', master_log_pos=(Position from other server);
+START SLAVE;
+```
+* Repeat the process on u1, and set u2 as the master.
+## Testing replication
+* Create a test database on u1.
+```CREATE DATABASE TESTDB;```
+* Show the tables in TESTDB on u2
+```SHOW TABLES IN TESTDB```
+* If it says "Empty Set", that means the database has replicated, but is still empty. This is good! If it gives you a Error 1049 "Unknown Database", this means the database hasn't replicated. 
+
+
