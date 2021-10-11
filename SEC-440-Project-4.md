@@ -99,6 +99,10 @@ vrrp_instance ha_vrrp {
 * Note: this config is for u1. Set the priority lower for u2 and also set state to backup.
 * Restart and enable the keepalived service
 # Day 3 
+## Install Mysql
+* Curl it from the site
+* Unpack
+* Config mysql.conf
 ## Installing Wordpress
 * Curl wordpress.org/latest.tar.gz to the web boxes to /var/www/html and unzip it.
 * Install php 
