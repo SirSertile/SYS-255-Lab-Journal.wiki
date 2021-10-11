@@ -101,6 +101,10 @@ vrrp_instance ha_vrrp {
 # Day 3 
 ## Installing Wordpress
 * Curl wordpress.org/latest.tar.gz to the web boxes to /var/www/html and unzip it.
+* Install php 
+```
+yum install php-common libapache2-mod-php php-cli -y
+```
 * Add a database & a user to the mysql database
 ```
 CREATE DATABASE wordpress;
