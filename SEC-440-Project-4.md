@@ -98,7 +98,14 @@ vrrp_instance ha_vrrp {
 ```
 * Note: this config is for u1. Set the priority lower for u2 and also set state to backup.
 * Restart and enable the keepalived service
-## Installing Drupal
-* [High availability](https://www.drupal.org/node/425990)
-* It'll be something behind the reverse proxy haproxy provides.
-* Install PHP and Composer
+# Day 3 
+## Installing Wordpress
+* Curl wordpress.org/latest.tar.gz to the web boxes to /var/www/html and unzip it.
+* Add a database & a user to the mysql database
+```
+CREATE DATABASE wordpress;
+CREATE USER wpuser;
+SET PASSWORD FOR wpuser='(somepassword)';
+GRANT ALL PRIVILEGES ON wordpress.* TO 'wpuser'@'%';
+```
+* Edit wp-config.php on both of the web boxes
