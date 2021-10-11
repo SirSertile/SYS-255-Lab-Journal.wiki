@@ -103,7 +103,9 @@ vrrp_instance ha_vrrp {
 * Curl wordpress.org/latest.tar.gz to the web boxes to /var/www/html and unzip it.
 * Install php 
 ```
-yum install php-common libapache2-mod-php php-cli -y
+yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm -y
+yum-config-manager --enable remi-php73
+
 ```
 * Add a database & a user to the mysql database
 ```
