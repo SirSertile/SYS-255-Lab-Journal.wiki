@@ -114,6 +114,9 @@ sudo yum install mysql-server
 [mysqld]
 bind-address    = 10.0.5.(100 or 101)
 server_id           = (1 or 2)
+log_bin             = /var/lib/mysql/mysql-bin.log
+log_bin_index       = /var/lib/mysql/mysql-bin.log.index
+relay_log           = /var/lib/mysql/mysql-relay-bin
 auto-increment-increment = 2
 auto-increment-offset = 2
 ```
@@ -132,7 +135,7 @@ GRANT REPLICATION SLAVE ON *.* TO 'replicauser'@'(other server's IP)' IDENTIFIED
 * On web02's mysql terminal run the following commands.
 ```
 STOP SLAVE;
-CHANGE MASTER TO master_host='(Other server's IP)', master_port=3306, master_user='replicauser', master_log_file='(File from other server)', master_log_pos=(Position from other server);
+CHANGE MASTER TO master_host='(Other server's IP)', master_port=3306, master_user='replicauser', master_log_file='(File from other server)', master_log_pos=(Position from other server), master_password='(password for replicauser)';
 START SLAVE;
 ```
 * Repeat the process on web01, and set web02 as the master.
