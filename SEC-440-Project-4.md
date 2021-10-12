@@ -100,9 +100,48 @@ vrrp_instance ha_vrrp {
 * Restart and enable the keepalived service
 # Day 3 
 ## Install Mysql
-* Curl it from the site
-* Unpack
-* Config mysql.conf
+* Wget the mysql rpm package from the site
+```
+wget https://dev.mysql.com/get/mysql80-community-release-el7-3.noarch.rpm
+```
+* Install the package with yum 
+```
+sudo rpm -ivh mysql80-community-release-el7-3.noarch.rpm
+sudo yum install mysql-server
+```
+* Edit the /etc/mysql/mysql.cnf file on u1 and u2 to include these lines
+```
+[mysqld]
+bind-address    = 10.0.5.(100 or 101)
+server_id           = (1 or 2)
+auto-increment-increment = 2
+auto-increment-offset = 2
+```
+* Restart mysql and check if it is running with ss
+* The default passwords are stored in /var/log/mysqld.log
+  - I set the passwords to MYSQL1!password for this demo
+## Set up a user to replicate between mysql instances
+* This is where it gets a bit tricky. Create the user with the OTHER server's IP
+```
+CREATE USER 'replicauser'@'(other server's IP)'; 
+GRANT REPLICATION SLAVE ON *.* TO 'replicauser'@'(other server's IP)' IDENTIFIED BY '(password)';
+```
+## Defining master/slave servers
+* Because of how numbers work, web01 is going to be the master server and web02 will be the slave server for this tutorial. 
+* Run ```SHOW MASTER STATUS;``` on web01's mysql terminal. The File and Position info are important for the next step. 
+* On web02's mysql terminal run the following commands.
+```
+STOP SLAVE;
+CHANGE MASTER TO master_host='(Other server's IP)', master_port=3306, master_user='replicauser', master_log_file='(File from other server)', master_log_pos=(Position from other server);
+START SLAVE;
+```
+* Repeat the process on web01, and set web02 as the master.
+## Testing replication
+* Create a test database on web01.
+```CREATE DATABASE TESTDB;```
+* Show the tables in TESTDB on web02
+```SHOW TABLES IN TESTDB```
+* If it says "Empty Set", that means the database has replicated, but is still empty. This is good! If it gives you a Error 1049 "Unknown Database", this means the database hasn't replicated. 
 ## Installing Wordpress
 * Curl wordpress.org/latest.tar.gz to the web boxes to /var/www/html and unzip it.
 * Install php 
