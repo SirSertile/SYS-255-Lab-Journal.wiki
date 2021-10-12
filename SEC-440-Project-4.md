@@ -44,14 +44,12 @@ server_id           = (1 or 2)
 log_bin             = /var/log/mysql/mysql-bin.log
 log_bin_index       = /var/log/mysql/mysql-bin.log.index
 relay_log           = /var/log/mysql/mysql-relay-bin
-relay_log_index     = /var/log/mysql/mysql-relay-bin.index
-expire_logs_days    = 10
-max_binlog_size     = 100M
-log_slave_updates   = 1
 auto-increment-increment = 2
 auto-increment-offset = 2
 ```
 * Restart mysql and check if it is running with ss
+* Default passwords are output to the log at /var/log/mysqld.log
+  - I set my password to MYSQL1!password to satisfy password security policy from mysql
 ## Set up a user to replicate between mysql instances
 * This is where it gets a bit tricky. Create the user with the OTHER server's IP
 ```
