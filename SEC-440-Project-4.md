@@ -64,7 +64,7 @@ GRANT REPLICATION SLAVE ON *.* TO 'replicauser'@'(other server's IP)' IDENTIFIED
 * On u2's mysql terminal run the following commands.
 ```
 STOP SLAVE;
-CHANGE MASTER TO master_host='(Other server's IP)', master_port=3306, master_user='replicauser', master_log_file='(File from other server)', master_log_pos=(Position from other server);
+CHANGE MASTER TO master_host='(Other server's IP)', master_port=3306, master_user='replicauser', master_log_file='(File from other server)', master_log_pos=(Position from other server), master_ssl=1;
 START SLAVE;
 ```
 * Repeat the process on u1, and set u2 as the master.
