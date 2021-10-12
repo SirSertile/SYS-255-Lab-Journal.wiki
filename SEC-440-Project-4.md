@@ -49,6 +49,8 @@ auto-increment-offset = 2
 ```
 * Restart mysql and check if it is running with ss
 * Default passwords are output to the log at /var/log/mysqld.log
+* Change your password in mysql so you can remember it
+  - ```SET PASSWORD FOR 'root'@'localhost' = 'MYSQL1!password';```
   - I set my password to MYSQL1!password to satisfy password security policy from mysql
 ## Set up a user to replicate between mysql instances
 * This is where it gets a bit tricky. Create the user with the OTHER server's IP
