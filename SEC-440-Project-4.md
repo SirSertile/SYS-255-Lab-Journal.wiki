@@ -132,6 +132,7 @@ auto-increment-offset = 2
 * This is where it gets a bit tricky. Create the user with the OTHER server's IP
 ```
 CREATE USER 'replicauser'@'(other server's IP)' IDENTIFIED BY 'REP1!password'; 
+ALTER USER 'replicauser'@'(other server's IP)' REQUIRE SSL;
 GRANT REPLICATION SLAVE ON *.* TO 'replicauser'@'(other server's IP)' IDENTIFIED BY '(password)';
 ```
 ## Defining master/slave servers
