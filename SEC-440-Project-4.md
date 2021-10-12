@@ -113,6 +113,10 @@ sudo yum install mysql-server
 ```
 [mysqld]
 bind-address    = 10.0.5.(100 or 101)
+ssl_ca=/var/lib/mysql/ca.pem
+ssl_cert=/var/lib/mysql/server-cert.pem
+ssl_key=/var/lib/mysql/server-key.pem
+require_secure_transport=ON
 server_id           = (1 or 2)
 log_bin             = /var/lib/mysql/mysql-bin.log
 log_bin_index       = /var/lib/mysql/mysql-bin.log.index
@@ -120,6 +124,7 @@ relay_log           = /var/lib/mysql/mysql-relay-bin
 auto-increment-increment = 2
 auto-increment-offset = 2
 ```
+* Run the mysql_ssl_rsa_setup command as sudo
 * Restart mysql and check if it is running with ss
 * The default passwords are stored in /var/log/mysqld.log
   - I set the passwords to MYSQL1!password for this demo
