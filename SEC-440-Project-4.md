@@ -123,7 +123,7 @@ auto-increment-offset = 2
 ## Set up a user to replicate between mysql instances
 * This is where it gets a bit tricky. Create the user with the OTHER server's IP
 ```
-CREATE USER 'replicauser'@'(other server's IP)'; 
+CREATE USER 'replicauser'@'(other server's IP)' IDENTIFIED BY 'REP1!password'; 
 GRANT REPLICATION SLAVE ON *.* TO 'replicauser'@'(other server's IP)' IDENTIFIED BY '(password)';
 ```
 ## Defining master/slave servers
