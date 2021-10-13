@@ -166,3 +166,10 @@ SET PASSWORD FOR wpuser='(somepassword)';
 GRANT ALL PRIVILEGES ON wordpress.* TO 'wpuser'@'%';
 ```
 * Edit wp-config.php on both of the web boxes
+
+
+## FINAL INSTRUCTIONS
+* Add databases to u1&u2
+* Link databases
+* Add wordpress to u1&u2
+* Reload firewall on ha1/ha2 with 443
