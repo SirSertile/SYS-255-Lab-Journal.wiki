@@ -76,7 +76,6 @@ START SLAVE;
 * If it says "Empty Set", that means the database has replicated, but is still empty. This is good! If it gives you a Error 1049 "Unknown Database", this means the database hasn't replicated. 
 ## DAY 2.5 
 * Scrap the whole haproxy idea, we are trying keepalived now. 
-![keepalived](https://github.com/SirSertile/SYS-255-Lab-Journal/blob/master/keepalived.png?raw=true)
 ## Install & Configure keepalived
 * Install keepalived with apt
 * Edit /etc/keepalived/keepalived.conf to contain these lines
