@@ -173,3 +173,4 @@ GRANT ALL PRIVILEGES ON wordpress.* TO 'wpuser'@'%';
 * Link databases
 * Add wordpress to u1&u2
 * Reload firewall on ha1/ha2 with 443
+* FIX MYSQL REPLICATION BROKEN?
