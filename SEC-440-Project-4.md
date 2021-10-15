@@ -122,6 +122,10 @@ log_bin_index       = /var/lib/mysql/mysql-bin.log.index
 relay_log           = /var/lib/mysql/mysql-relay-bin
 auto-increment-increment = 2
 auto-increment-offset = 2
+[client]
+ssl-ca=/var/lib/mysql/client-cert.pem
+ssl-cert=/var/lib/mysql/client-cert.pem
+ssl-key=/var/lib/mysql/client-key.pem
 ```
 * Run the mysql_ssl_rsa_setup command as sudo
 * Restart mysql and check if it is running with ss
