@@ -178,3 +178,6 @@ GRANT ALL PRIVILEGES ON wordpress.* TO 'wpuser'@'%';
 * Add wordpress to u1&u2
 * Reload firewall on ha1/ha2 with 443
 * FIX MYSQL REPLICATION BROKEN?
+## FINAL FINAL INSTRUCTIONS
+* Install mariadb and mariadb-server
+* Start the mariadb service
