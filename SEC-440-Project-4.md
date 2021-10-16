@@ -16,7 +16,6 @@ ens160:
   gateway4: 10.0.6.1
 ```
 * sudo netplan apply 
-
 * Update apt packages
 * Install mariadb-server
 
