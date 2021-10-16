@@ -10,13 +10,15 @@
 ```
 ens160:
   addresses:
-    - 10.0.6.(21 or 22)/24
+    - 10.0.6.(21,22,23)/24
   nameservers:
     addresses: [10.0.6.1]
   gateway4: 10.0.6.1
 ```
 * sudo netplan apply 
 
+* Update apt packages
+* Install mariadb-server
 
 
 # DAY 1
