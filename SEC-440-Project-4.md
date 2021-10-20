@@ -92,3 +92,4 @@ GRANT ALL PRIVILEGES ON wordpress.* TO 'wpuser'@'%';
 ```setsebool -P httpd_can_network_connect 1```
 * Restart httpd 
 * Visit the local address of web01 and walk through the wordpress installation process
+* Change the site ID and set it to the external IP
