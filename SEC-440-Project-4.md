@@ -72,12 +72,14 @@ rule 12 {
 ```
 * Commit and save. 
 ## Installing Wordpress
+* Install mysql, which should install mariadb on centos 7
+https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7
 * Curl wordpress.org/latest.tar.gz to the web boxes to /var/www/html and unzip it.
 * Install php 
 ```
 yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm -y
-yum-config-manager --enable remi-php73
-
+yum-config-manager --enable remi-php72
+yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysql –y
 ```
 * Add a database & a user to the mysql database
 ```
