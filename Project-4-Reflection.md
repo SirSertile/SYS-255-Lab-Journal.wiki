@@ -1,1 +1,2 @@
 I started by working with haproxy, keepalived, and mysql. I tried this with U1/2 and setting up master/replica replication, but ran into some extreme issues. I pivoted to working on the web01 and web02 boxes with MariaDB and replication. However, I constantly had issues with master/replica replicawtion not working. After struggling for a week, I talked to Devin and switched my focus to MariaDB and Galera Cluster. 
+After struggling for a few more days after getting Galera Cluster set up, I asked Joe about what I should do, and he suggested I try diagnosing SElinux issues. 
