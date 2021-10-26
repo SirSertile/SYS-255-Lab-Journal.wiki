@@ -40,3 +40,14 @@ wg set wg0 private-key privatekey
 wg set wg0 listen-port 51900
 ip link set wg0 up
 ```
+# Linking the endpoints
+* On xubuntu-lan
+```
+wg set wg0 peer (aws01 public key) allowed-ips
+10.0.101.1/32 endpoint ec2-3-88-197-168.compute-1.amazonaws.com:51900
+```
+* On AWS01
+```
+wg set wg0 peer (xubuntu-lan public key) allowed-ips
+10.0.101.2/32 endpoint 10.0.5.6:51900
+```
