@@ -4,7 +4,7 @@
 * Select the t2.micro tier instance 
 * Select the ubuntu 20.04 OS
 * Add a Name tag and name it aws01
-* Add a custom tcp port to the security group allowing access to 80/TCP
+* Add a custom tcp port to the security group allowing access to 80/TCP and 51900/UDP
 * Create a custom key pair & send it to xubuntu-lan box
 * Chmod the key file. For this example I am using key.pem as the key file name
 ```
@@ -51,3 +51,10 @@ wg set wg0 peer (aws01 public key) allowed-ips
 wg set wg0 peer (xubuntu-lan public key) allowed-ips
 10.0.101.2/32 endpoint 10.0.5.6:51900
 ```
+# Saving the config
+* Run the command 
+```
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+```
+* On both boxes, add the Address = line to [Interface]
+* On xubuntu-lan, add the line PersistentKeepAlive = 25 to the [Peer] section
