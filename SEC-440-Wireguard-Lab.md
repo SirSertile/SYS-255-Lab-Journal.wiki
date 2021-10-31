@@ -58,7 +58,7 @@ wg showconf wg0 | tee /etc/wireguard/wg0.conf
 ```
 * On both boxes, add the Address = line to [Interface]
 * On xubuntu-lan, add the line PersistentKeepAlive = 25 to the [Peer] section
-* On xubuntu-lan, add the following lines to wg0.conf
+* On xubuntu-lan and AWS01, add the following lines to wg0.conf
 ```
 PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
 ACCEPT; iptables -t nat -A POSTROUTING -o ens162 -j MASQUERADE
