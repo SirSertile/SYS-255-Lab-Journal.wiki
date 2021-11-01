@@ -7,6 +7,7 @@
 * [[SEC-440 Project 4]]
 * [[SEC-440 Cleanup]]
 * [[SEC-440 Wireguard Lab]]
+* [[SEC-440 Project 4]]
 ## SEC-335 SP20
 4/9/21: [[SEC-335 BEeF and Ettercap]]
 
