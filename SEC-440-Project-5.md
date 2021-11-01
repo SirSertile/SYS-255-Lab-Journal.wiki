@@ -75,6 +75,9 @@ AccountPasswordSet splunk
 AccountConnect splunk
 ```
 * To check the status, use the AccountStatusGet command.
+# TODO
+* Configure routes through the VPN 
+* yo  
 # Installing Splunk on xubuntu-lan
 # Installing Splunk UF on AWS01
 ## Installing Apache2
