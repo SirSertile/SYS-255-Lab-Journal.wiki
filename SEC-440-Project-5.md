@@ -77,7 +77,9 @@ AccountConnect splunk
 * To check the status, use the AccountStatusGet command.
 # TODO
 * Configure routes through the VPN 
-* yo  
+* yo 
+https://forum.vpngate.net/viewtopic.php?t=4143
+
 # Installing Splunk on xubuntu-lan
 # Installing Splunk UF on AWS01
 ## Installing Apache2
