@@ -31,6 +31,32 @@ apt-get install build-essential -y
 ```
 wget https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/releases/download/v4.38-9760-rtm/softether-vpnserver-v4.38-9760-rtm-2021.08.17-linux-x64-64bit.tar.gz
 ```
+* Untar the file 
+* cd to the vpnserver file and run the makefile as sudo
+* Move the vpnserver files to local
+```
+cd ..
+mv vpnserver /usr/local
+cd /usr/local/vpnserver/
+chmod 600 *
+chmod 700 vpnserver
+chmod 700 vpncmd
+```
+* Also download the vpn client
+```
+wget https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/releases/download/v4.38-9760-rtm/softether-vpnclient-v4.38-9760-rtm-2021.08.17-linux-x64-64bit.tar.gz
+```
+* Untar the file 
+* cd to the vpnclient file and run the makefile as sudo
+* Move the vpnclient files to local
+```
+cd ..
+mv vpnclient /usr/local
+cd /usr/local/vpnclient/
+chmod 600 *
+chmod 700 vpnclient 
+chmod 700 vpncmd
+```
 ## Starting and configuring vpnserver
 * Run ```/usr/local/vpnserver/vpnserver start ```
 * Run ```/usr/local/vpnserver/vpncmd ```
@@ -75,13 +101,72 @@ AccountPasswordSet splunk
 AccountConnect splunk
 ```
 * To check the status, use the AccountStatusGet command.
-# TODO
-* Configure routes through the VPN 
-* yo 
-https://forum.vpngate.net/viewtopic.php?t=4143
-
-# Installing Splunk on xubuntu-lan
-# Installing Splunk UF on AWS01
-## Installing Apache2
+# Connecting as the client
+* Run the command
+```
+netstat -rn
+```
+* Note down the routes
+* Run the command
+```
+dhclient (vpn interface name)
+```
+* Run the command
+```
+netstat -rn
+```
+* Remove the route for all traffic created by dhclient
+```
+ip route del default via (ip address) 
+```
+# Connecting the server interface
+* You will have to edit the netplan file at /etc/netplan
+* Add an additional interface for vpn_vpn
+```
+vpn_vpn:
+  dhcp4: false
+  dhcp6: false
+  addresses: 
+    - 192.168.30.2/24
+  nameservers:
+    addresses: 192.168.30.1
+  routes:
+    - to: 192.168.30.0/24
+      via: 192.168.30.2
+```
+* Now you have an interface to connect to for our splunk instance
+# Installing Splunk on AWS01
+* Wget this file
+```
+wget -O splunk-8.2.3-cd0848707637-linux-2.6-amd64.deb 'https://download.splunk.com/products/splunk/releases/8.2.3/linux/splunk-8.2.3-cd0848707637-linux-2.6-amd64.deb'
+```
+* Unpack it with dpkg
+```
+dpkg -i (splunk file)
+```
+* cd to /opt/splunk and run the following
+```
+sudo ./splunk --accept-license start
+```
+* Open 192.168.30.2:8000 from xubuntu-lan's web browser
+# Installing Splunk UF on web01
+## Installing VPN client 
+* Install the VPN client as you did with xubuntu-lan 
+* Instead of build-essentials with apt, install the following
+```
+yum install gcc gcc-c++ kernel-devel make
+```
+## Static IP addressing 
+* Make a copy /etc/sysconfig/network-scripts/ifcfg-ens192 and name it ifcfg-vpn
+* Edit the device and name lines to be vpn_vpn, and assign it the appropriate gateway and DNS. Make the IP 192.168.30.3
+## Installing UF 
+* Download the universal forwarder 
+```
+wget -O splunkforwarder-8.2.3-cd0848707637-linux-2.6-x86_64.rpm 'https://download.splunk.com/products/universalforwarder/releases/8.2.3/linux/splunkforwarder-8.2.3-cd0848707637-linux-2.6-x86_64.rpm'
+```
+* Install it with rpm 
+```
+sudo rpm -ivh (splunk forwarder .rpm file)
+```
 ## Configuring UF to ingest logs
 ## Ingesting logs with UF
