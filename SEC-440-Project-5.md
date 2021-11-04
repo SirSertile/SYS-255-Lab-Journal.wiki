@@ -169,4 +169,7 @@ wget -O splunkforwarder-8.2.3-cd0848707637-linux-2.6-x86_64.rpm 'https://downloa
 sudo rpm -ivh (splunk forwarder .rpm file)
 ```
 ## Configuring UF to ingest logs
+* On the xubuntu-lan box, visit the splunk install at 192.168.30.2:8000 
+* Navigate to Settings > Forwarding and receiving > Receive Data > Add new
+* Add post 9997/tcp
 ## Ingesting logs with UF
