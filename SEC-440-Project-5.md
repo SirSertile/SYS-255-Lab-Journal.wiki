@@ -1,5 +1,5 @@
 # AWS setup
-* Make sure 80/tcp is open. T
+* Make sure 80/tcp and 443/tcp are open.
 # Installing Softether 
 ## Xubuntu-lan ( client ) 
 * Install essential build tools
