@@ -173,3 +173,4 @@ sudo rpm -ivh (splunk forwarder .rpm file)
 * Navigate to Settings > Forwarding and receiving > Receive Data > Add new
 * Add post 9997/tcp
 ## Ingesting logs with UF
+* Run the command ```./splunk add monitor /var/log/httpd/access_log```
