@@ -12,7 +12,7 @@
     "client_id":"(actual client id)",
     "client_secret":"(client secret that you copied somewhere safe)",
     "authorization_base_url":"https://github.com/login/oauth/authorize",
-    "token_url":"https://github.com/login/oauth/access_token",
+    "token_url":"https://github.com/login/oauth/access_token"
 }
 ```
 ## Running it locally
@@ -41,4 +41,8 @@ pip3 install wheel
 * Install the requirements.txt 
 ```
 pip3 install -r requirements.txt
+```
+* Run app.py with python3
+```
+python3 app.py
 ```
