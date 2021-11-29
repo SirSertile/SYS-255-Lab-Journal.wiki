@@ -10,6 +10,7 @@
 * [[SEC-440 Project 5]]
 * [[SEC-440 Federated Identity Lab]]
 * [[SEC-440 Kerberos Lab]]
+* [[SEC-440 WAC]]
 ## SEC-335 SP20
 4/9/21: [[SEC-335 BEeF and Ettercap]]
 
