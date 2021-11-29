@@ -1,8 +1,12 @@
+# Why Softether and Splunk?
+I chose to implement the Softether VPN to secure Splunk's communications. Splunk is a powerful SIEM to aggregate logs. This use case could be used to connect multiple sites with a site-to-site VPN to a remote Splunk instance for logging of data. Additionally, instead of having to deal with complex routing structures and ports for Splunk, we just have to connect to the VPN. Additionally, as Splunk logs sensitive data, intercepting Splunk traffic could be a potential information goldmine for attackers. If secured with a VPN, the packets will have Splunk's encryption along with the security of a VPN that attackers would have to penetrate in order to access this information. 
+# Post-Setup 
+After setting this up, Splunk should work successfully. As VPNs add another NIC, the hostnames and IPs will be the original ones, and will be logged in splunk appropriately. Additionally, this allows you to integrate additional remote systems seamlessly. If you port forward Softether, you can VPN in additional computers from a remote site, allowing you to log BYOD assets or systems that are used in remote work. 
 # AWS setup
-* Make sure 80/tcp and 443/tcp are open.
+* Make sure the 80/tcp and 443/tcp ports are open.
 # Installing Softether 
 ## Xubuntu-lan ( client ) 
-* Install essential build tools
+* Install essential build tools on xubuntu-lan
 ```
 apt-get install build-essential -y
 ```     
